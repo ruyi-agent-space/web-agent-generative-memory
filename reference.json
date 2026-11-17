@@ -1,0 +1,864 @@
+{
+  "asOf": "2026-11-11",
+  "topics": [
+    {
+      "id": "training",
+      "zh": "策略训练",
+      "en": "Policy training"
+    },
+    {
+      "id": "planning",
+      "zh": "规划与恢复",
+      "en": "Planning & recovery"
+    },
+    {
+      "id": "search",
+      "zh": "搜索与研究",
+      "en": "Search & research"
+    },
+    {
+      "id": "data",
+      "zh": "数据与环境",
+      "en": "Data & environments"
+    },
+    {
+      "id": "grounding",
+      "zh": "视觉定位",
+      "en": "Visual grounding"
+    },
+    {
+      "id": "interfaces",
+      "zh": "动作与接口",
+      "en": "Actions & interfaces"
+    },
+    {
+      "id": "memory",
+      "zh": "长程记忆",
+      "en": "Long-horizon memory"
+    },
+    {
+      "id": "evaluation",
+      "zh": "评测可靠性",
+      "en": "Evaluation reliability"
+    },
+    {
+      "id": "safety",
+      "zh": "安全与授权",
+      "en": "Safety & authorization"
+    },
+    {
+      "id": "systems",
+      "zh": "系统与运行时",
+      "en": "Systems & runtime"
+    }
+  ],
+  "papers": [
+    {
+      "id": "ref1",
+      "title": "WebDancer: Towards Autonomous Information Seeking Agency",
+      "year": "2025",
+      "venue": "NeurIPS 2025",
+      "type": "Conference paper",
+      "topic": "training",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/af043aee9cb137785d93195c6cf4cd96-Abstract-Conference.html",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref2",
+      "title": "How to Train Your LLM Web Agent: A Statistical Diagnosis",
+      "year": "2025",
+      "venue": "NeurIPS 2025",
+      "type": "Conference paper",
+      "topic": "training",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4d239452d41ded07139801d7c966c629-Abstract-Conference.html",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref3",
+      "title": "WebAgent-R1: Training Web Agents via End-to-End Multi-Turn Reinforcement Learning",
+      "year": "2025",
+      "venue": "EMNLP 2025",
+      "type": "Conference paper",
+      "topic": "training",
+      "url": "https://aclanthology.org/2025.emnlp-main.401/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref4",
+      "title": "EvolveSearch: An Iterative Self-Evolving Search Agent",
+      "year": "2025",
+      "venue": "EMNLP 2025",
+      "type": "Conference paper",
+      "topic": "training",
+      "url": "https://aclanthology.org/2025.emnlp-main.663/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref5",
+      "title": "WebSailor: Navigating Super-human Reasoning for Web Agent",
+      "year": "2025",
+      "venue": "arXiv / Alibaba Tongyi",
+      "type": "Preprint / industrial research",
+      "topic": "training",
+      "url": "https://arxiv.org/abs/2507.02592",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref6",
+      "title": "Trust Within? Seek Beyond? Knowledge Boundary Aware Policy Optimization for Agentic Search",
+      "year": "2026",
+      "venue": "ACL 2026",
+      "type": "Conference paper",
+      "topic": "training",
+      "url": "https://aclanthology.org/2026.acl-long.1276/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref7",
+      "title": "Agentic-DPO: From Imitation to Agentic Policy Optimization on Expert Trajectories",
+      "year": "2026",
+      "venue": "arXiv 2026",
+      "type": "Preprint; NeurIPS 2026 watchlist",
+      "topic": "training",
+      "url": "https://arxiv.org/abs/2607.10601",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref9",
+      "title": "Web Agents with World Models: Learning and Leveraging Environment Dynamics in Web Navigation",
+      "year": "2025",
+      "venue": "ICLR 2025",
+      "type": "Conference paper",
+      "topic": "planning",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a00548031e4647b13042c97c922fadf1-Abstract-Conference.html",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref10",
+      "title": "Browsing Like Human: A Multimodal Web Agent with Experiential Fast-and-Slow Thinking",
+      "year": "2025",
+      "venue": "ACL 2025",
+      "type": "Conference paper",
+      "topic": "planning",
+      "url": "https://aclanthology.org/2025.acl-long.697/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref11",
+      "title": "Mango: Multi-Agent Web Navigation via Global-View Optimization",
+      "year": "2026",
+      "venue": "ACL 2026",
+      "type": "Conference paper",
+      "topic": "planning",
+      "url": "https://aclanthology.org/2026.acl-long.646/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref12",
+      "title": "Why Do LLM-based Web Agents Fail? A Hierarchical Planning Perspective",
+      "year": "2026",
+      "venue": "ACL 2026",
+      "type": "Conference paper",
+      "topic": "planning",
+      "url": "https://aclanthology.org/2026.acl-long.1483/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref13",
+      "title": "ColorBrowserAgent: Complex Long-Horizon Browser Agent with Adaptive Knowledge Evolution",
+      "year": "2026",
+      "venue": "ACL 2026 Industry Track",
+      "type": "Conference paper / industry",
+      "topic": "planning",
+      "url": "https://aclanthology.org/2026.acl-industry.46/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref14",
+      "title": "Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks",
+      "year": "2025",
+      "venue": "ICML 2025",
+      "type": "Conference paper",
+      "topic": "planning",
+      "url": "https://proceedings.mlr.press/v267/erdogan25a.html",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref15",
+      "title": "DeepPlanner: Scaling Planning Capability for Deep Research Agents via Advantage Shaping",
+      "year": "2026",
+      "venue": "Findings of ACL 2026",
+      "type": "Conference paper",
+      "topic": "planning",
+      "url": "https://aclanthology.org/2026.findings-acl.370/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref16",
+      "title": "LUMINA: Long-horizon Understanding for Multi-turn Interactive Agents",
+      "year": "2026",
+      "venue": "Findings of ACL 2026",
+      "type": "Conference paper",
+      "topic": "planning",
+      "url": "https://aclanthology.org/2026.findings-acl.190/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref18",
+      "title": "WebWalker: Benchmarking LLMs in Web Traversal",
+      "year": "2025",
+      "venue": "ACL 2025",
+      "type": "Conference paper",
+      "topic": "search",
+      "url": "https://aclanthology.org/2025.acl-long.508/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref19",
+      "title": "Infogent: An Agent-Based Framework for Web Information Aggregation",
+      "year": "2025",
+      "venue": "Findings of NAACL 2025",
+      "type": "Conference paper",
+      "topic": "search",
+      "url": "https://aclanthology.org/2025.findings-naacl.318/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref20",
+      "title": "Nested Browser-Use Learning for Agentic Information Seeking",
+      "year": "2026",
+      "venue": "ACL 2026",
+      "type": "Conference paper",
+      "topic": "search",
+      "url": "https://aclanthology.org/2026.acl-long.1049/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref21",
+      "title": "Agentic-R: Learning to Retrieve for Agentic Search",
+      "year": "2026",
+      "venue": "Findings of ACL 2026",
+      "type": "Conference paper",
+      "topic": "search",
+      "url": "https://aclanthology.org/2026.findings-acl.785/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref22",
+      "title": "Table-as-Search: Agentic Information Seeking is Table Completion",
+      "year": "2026",
+      "venue": "Findings of ACL 2026",
+      "type": "Conference paper",
+      "topic": "search",
+      "url": "https://aclanthology.org/2026.findings-acl.743/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref23",
+      "title": "Tongyi DeepResearch Technical Report",
+      "year": "2025",
+      "venue": "arXiv / Tongyi Lab",
+      "type": "Technical report / industrial research",
+      "topic": "search",
+      "url": "https://arxiv.org/abs/2510.24701",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref24",
+      "title": "S2G-RAG: Structured Sufficiency and Gap Judging for Iterative Retrieval-Augmented QA",
+      "year": "2026",
+      "venue": "ACL 2026",
+      "type": "Conference paper",
+      "topic": "search",
+      "url": "https://aclanthology.org/2026.acl-long.1185/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref25",
+      "title": "Eval-RAR: Evaluation-Driven Retrieval-Augmented Reasoning via Reinforcement Learning",
+      "year": "2026",
+      "venue": "Findings of ACL 2026",
+      "type": "Conference paper",
+      "topic": "search",
+      "url": "https://aclanthology.org/2026.findings-acl.189/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref26",
+      "title": "AWARE: Agentic Knowledge Warehousing for Contextual Intelligence",
+      "year": "2026",
+      "venue": "Findings of ACL 2026",
+      "type": "Conference paper",
+      "topic": "search",
+      "url": "https://aclanthology.org/2026.findings-acl.120/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref27",
+      "title": "Search More, Think Less: Rethinking Long-Horizon Agentic Search for Efficiency and Generalization",
+      "year": "2026",
+      "venue": "arXiv 2026",
+      "type": "Preprint; NeurIPS 2026 watchlist",
+      "topic": "search",
+      "url": "https://arxiv.org/abs/2602.22675",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref28",
+      "title": "InterLV-Search: Benchmarking Interleaved Multimodal Agentic Search",
+      "year": "2026",
+      "venue": "arXiv 2026",
+      "type": "Preprint; NeurIPS 2026 watchlist",
+      "topic": "search",
+      "url": "https://arxiv.org/abs/2605.07510",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref30",
+      "title": "OpenWebVoyager: Building Multimodal Web Agents via Iterative Real-World Exploration, Feedback and Optimization",
+      "year": "2025",
+      "venue": "ACL 2025",
+      "type": "Conference paper",
+      "topic": "data",
+      "url": "https://aclanthology.org/2025.acl-long.1336/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref31",
+      "title": "WebShaper: Agentically Data Synthesizing via Information-Seeking Formalization",
+      "year": "2025",
+      "venue": "arXiv / Alibaba-NLP",
+      "type": "Preprint / industrial research",
+      "topic": "data",
+      "url": "https://arxiv.org/abs/2507.15061",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref32",
+      "title": "GTA: Generating Long-horizon Tasks for Web Agents at Scale",
+      "year": "2026",
+      "venue": "ACL 2026",
+      "type": "Conference paper",
+      "topic": "data",
+      "url": "https://aclanthology.org/2026.acl-long.856/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref33",
+      "title": "EnvScaler: Scaling Tool-Interactive Environments for LLM Agent via Programmatic Synthesis",
+      "year": "2026",
+      "venue": "Findings of ACL 2026",
+      "type": "Conference paper",
+      "topic": "data",
+      "url": "https://aclanthology.org/2026.findings-acl.407/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref34",
+      "title": "Beyond Stochastic Exploration: What Makes Training Data Valuable for Agentic Search",
+      "year": "2026",
+      "venue": "Findings of ACL 2026",
+      "type": "Conference paper",
+      "topic": "data",
+      "url": "https://aclanthology.org/2026.findings-acl.160/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref35",
+      "title": "Towards General Agentic Intelligence via Environment Scaling",
+      "year": "2026",
+      "venue": "Findings of ACL 2026",
+      "type": "Conference paper",
+      "topic": "data",
+      "url": "https://aclanthology.org/2026.findings-acl.872/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref36",
+      "title": "AgentSkiller: Scaling Generalist Agent Intelligence through Semantically Integrated Cross-Domain Data Synthesis",
+      "year": "2026",
+      "venue": "arXiv 2026",
+      "type": "Preprint; NeurIPS 2026 watchlist",
+      "topic": "data",
+      "url": "https://arxiv.org/abs/2602.09372",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref37",
+      "title": "Learning from Failure: Inference-Time Self-Improvement for Computer-Use Agents",
+      "year": "2026",
+      "venue": "arXiv 2026",
+      "type": "Preprint",
+      "topic": "data",
+      "url": "https://arxiv.org/abs/2606.31270",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref38",
+      "title": "Symbiotic Cooperation for Web Agents: Harnessing Complementary Strengths of Large and Small LLMs",
+      "year": "2026",
+      "venue": "Conference on Parsimony and Learning 2026 (PMLR)",
+      "type": "Conference paper",
+      "topic": "data",
+      "url": "https://proceedings.mlr.press/v328/zhang26a.html",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref40",
+      "title": "Navigating the Digital World as Humans Do: Universal Visual Grounding for GUI Agents",
+      "year": "2025",
+      "venue": "ICLR 2025",
+      "type": "Conference paper",
+      "topic": "grounding",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ca0e369689dadb25a5345ba9755ad6f-Abstract-Conference.html",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref41",
+      "title": "Grounding Multimodal Large Language Model in GUI World",
+      "year": "2025",
+      "venue": "ICLR 2025",
+      "type": "Conference paper",
+      "topic": "grounding",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/31fc85f7461ce71eadf27fb7281973bd-Abstract-Conference.html",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref43",
+      "title": "Beyond Browsing: API-Based Web Agents",
+      "year": "2025",
+      "venue": "Findings of ACL 2025",
+      "type": "Conference paper",
+      "topic": "interfaces",
+      "url": "https://aclanthology.org/2025.findings-acl.577/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref44",
+      "title": "Webwright: A Terminal Is All You Need for Web Agents",
+      "year": "2026",
+      "venue": "Microsoft Research",
+      "type": "Technical report / research release",
+      "topic": "interfaces",
+      "url": "https://www.microsoft.com/en-us/research/articles/webwright-a-terminal-is-all-you-need-for-web-agents/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref45",
+      "title": "Position: Web Agents Should Use Typed Actions Instead of Click-Based Browsing",
+      "year": "2026",
+      "venue": "ICML 2026",
+      "type": "Position paper",
+      "topic": "interfaces",
+      "url": "https://www.microsoft.com/en-us/research/publication/web-agents-should-use-typed-actions-instead-of-click-based-browsing/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref47",
+      "title": "R2D2: Remembering, Replaying and Dynamic Decision Making with a Reflective Agentic Memory",
+      "year": "2025",
+      "venue": "ACL 2025",
+      "type": "Conference paper",
+      "topic": "memory",
+      "url": "https://aclanthology.org/2025.acl-long.1464/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref48",
+      "title": "COMPASS: Enhancing Agent Long-Horizon Reasoning with Evolving Context",
+      "year": "2026",
+      "venue": "ACL 2026",
+      "type": "Conference paper",
+      "topic": "memory",
+      "url": "https://aclanthology.org/2026.acl-long.152/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref49",
+      "title": "ReSum: Unlocking Long-Horizon Search Intelligence via Context Summarization",
+      "year": "2025",
+      "venue": "arXiv / Tongyi Lab",
+      "type": "Preprint / industrial research",
+      "topic": "memory",
+      "url": "https://arxiv.org/abs/2509.13313",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref50",
+      "title": "OS-Symphony: A Holistic Framework for Robust and Generalist Computer-Using Agents",
+      "year": "2026",
+      "venue": "ACL 2026",
+      "type": "Conference paper",
+      "topic": "memory",
+      "url": "https://aclanthology.org/2026.acl-long.1021/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref51",
+      "title": "Agent Workflow Memory",
+      "year": "2025",
+      "venue": "ICML 2025",
+      "type": "Conference paper",
+      "topic": "memory",
+      "url": "https://proceedings.mlr.press/v267/wang25bx.html",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref52",
+      "title": "Memory as Action: Autonomous Context Curation for Long-Horizon Agentic Tasks",
+      "year": "2026",
+      "venue": "Findings of ACL 2026",
+      "type": "Conference paper",
+      "topic": "memory",
+      "url": "https://aclanthology.org/2026.findings-acl.956/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref53",
+      "title": "Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents",
+      "year": "2026",
+      "venue": "ACL 2026",
+      "type": "Conference paper",
+      "topic": "memory",
+      "url": "https://aclanthology.org/2026.acl-long.981/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref54",
+      "title": "MemPO: Self-Memory Policy Optimization for Long-Horizon Agents",
+      "year": "2026",
+      "venue": "Findings of ACL 2026",
+      "type": "Conference paper",
+      "topic": "memory",
+      "url": "https://aclanthology.org/2026.findings-acl.1166/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref55",
+      "title": "Cognitive Scaffold: From Fluid Context to Crystallized Memory for Long-Horizon DeepResearch Agents",
+      "year": "2026",
+      "venue": "ACL 2026",
+      "type": "Conference paper",
+      "topic": "memory",
+      "url": "https://aclanthology.org/2026.acl-long.1170/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref56",
+      "title": "MemoBrain: Executive Memory as an Agentic Brain for Reasoning",
+      "year": "2026",
+      "venue": "Findings of ACL 2026",
+      "type": "Conference paper",
+      "topic": "memory",
+      "url": "https://aclanthology.org/2026.findings-acl.127/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref57",
+      "title": "Diagnosing and Mitigating Context Rot in Long-horizon Search",
+      "year": "2026",
+      "venue": "arXiv 2026",
+      "type": "Preprint",
+      "topic": "memory",
+      "url": "https://arxiv.org/abs/2606.29718",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref59",
+      "title": "The BrowserGym Ecosystem for Web Agent Research",
+      "year": "2025",
+      "venue": "TMLR 2025",
+      "type": "Journal paper",
+      "topic": "evaluation",
+      "url": "https://mlanthology.org/tmlr/2025/dechezelles2025tmlr-browsergym/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref60",
+      "title": "An Illusion of Progress? Assessing the Current State of Web Agents",
+      "year": "2025",
+      "venue": "COLM 2025",
+      "type": "Conference paper",
+      "topic": "evaluation",
+      "url": "https://colmweb.org/2025/AcceptedPapers.html",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref61",
+      "title": "MMInA: Benchmarking Multihop Multimodal Internet Agents",
+      "year": "2025",
+      "venue": "Findings of ACL 2025",
+      "type": "Conference paper",
+      "topic": "evaluation",
+      "url": "https://aclanthology.org/2025.findings-acl.703/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref62",
+      "title": "VideoWebArena: Evaluating Long Context Multimodal Agents with Video Understanding Web Tasks",
+      "year": "2025",
+      "venue": "ICLR 2025",
+      "type": "Conference paper",
+      "topic": "evaluation",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/5b555804d495321df2e3208cc27f4fbc-Abstract-Conference.html",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref64",
+      "title": "WebInject: Prompt Injection Attack to Web Agents",
+      "year": "2025",
+      "venue": "EMNLP 2025",
+      "type": "Conference paper",
+      "topic": "safety",
+      "url": "https://aclanthology.org/2025.emnlp-main.104/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref65",
+      "title": "The Dangers of Indirect Prompt Injection Attacks on LLM-based Autonomous Web Navigation Agents: A Demonstration",
+      "year": "2025",
+      "venue": "EMNLP 2025 System Demonstrations",
+      "type": "Demo paper",
+      "topic": "safety",
+      "url": "https://aclanthology.org/2025.emnlp-demos.55/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref66",
+      "title": "Benchmarking Web Agent Safety under E-commerce Deceptive Interfaces",
+      "year": "2026",
+      "venue": "ACL 2026",
+      "type": "Conference paper",
+      "topic": "safety",
+      "url": "https://aclanthology.org/2026.acl-long.1009/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref67",
+      "title": "Don't Click That: Teaching Web Agents to Resist Deceptive Interfaces",
+      "year": "2026",
+      "venue": "ACL 2026",
+      "type": "Conference paper",
+      "topic": "safety",
+      "url": "https://aclanthology.org/2026.acl-long.310/",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref69",
+      "title": "The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution",
+      "year": "2026",
+      "venue": "ICLR 2026",
+      "type": "Conference paper",
+      "topic": "systems",
+      "url": "https://github.com/hkust-nlp/Toolathlon",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref70",
+      "title": "EnterpriseLab: A Full-Stack Platform for developing and deploying agents in Enterprises",
+      "year": "2026",
+      "venue": "arXiv 2026",
+      "type": "Preprint; NeurIPS 2026 watchlist",
+      "topic": "systems",
+      "url": "https://arxiv.org/abs/2603.21630",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref71",
+      "title": "TraceLab: Characterizing Coding Agent Workloads for LLM Serving",
+      "year": "2026",
+      "venue": "arXiv 2026",
+      "type": "Preprint / systems trace study",
+      "topic": "systems",
+      "url": "https://arxiv.org/abs/2606.30560",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref72",
+      "title": "Irminsul: MLA-Native Position-Independent Caching for Agentic LLM Serving",
+      "year": "2026",
+      "venue": "arXiv 2026",
+      "type": "Preprint; NeurIPS 2026 watchlist",
+      "topic": "systems",
+      "url": "https://arxiv.org/abs/2605.05696",
+      "status": "reference",
+      "date": null
+    },
+    {
+      "id": "ref73",
+      "title": "AgentPulse: A Continuous Multi-Signal Framework for Evaluating AI Agents in Deployment",
+      "year": "2026",
+      "venue": "arXiv 2026 / NeurIPS 2026 Datasets & Benchmarks companion artifact",
+      "type": "Preprint / deployment evaluation framework",
+      "topic": "systems",
+      "url": "https://arxiv.org/abs/2604.24038",
+      "status": "reference",
+      "date": null
+    }
+  ],
+  "vendors": [
+    {
+      "name": "Google",
+      "products": "WebMCP、Gemini Computer Use / Chrome Agent",
+      "route": {
+        "zh": "网页工具化 + 视觉回退",
+        "en": "Structured web tools + visual fallback"
+      },
+      "url": "https://developer.chrome.com/docs/ai/agents",
+      "status": "reference"
+    },
+    {
+      "name": "Microsoft",
+      "products": "MagenticLite、MagenticBrain、Fara1.5",
+      "route": {
+        "zh": "小模型编排 + 专用浏览器模型",
+        "en": "Small-model orchestration + specialist browser model"
+      },
+      "url": "https://www.microsoft.com/en-us/research/blog/magenticlite-magenticbrain-fara1-5-an-agentic-experience-optimized-for-small-models/",
+      "status": "reference"
+    },
+    {
+      "name": "OpenAI",
+      "products": "Operator / Computer-Using Agent (CUA)、Computer Use",
+      "route": {
+        "zh": "通用视觉动作 + 工具协同",
+        "en": "General visual actions + tool orchestration"
+      },
+      "url": "https://openai.com/index/computer-using-agent/",
+      "status": "reference"
+    },
+    {
+      "name": "ByteDance",
+      "products": "UI-TARS / UI-TARS-2、Agent TARS、UI-TARS Desktop、Midscene",
+      "route": {
+        "zh": "原生 GUI 模型 + 多轮强化学习",
+        "en": "Native GUI models + multi-turn RL"
+      },
+      "url": "https://seed.bytedance.com/en/public_papers/ui-tars-pioneering-automated-gui-interaction-with-native-agents",
+      "status": "reference"
+    },
+    {
+      "name": "Anthropic",
+      "products": "Claude Computer Use、Research、Claude for Chrome / Cowork",
+      "route": {
+        "zh": "计算机操作 + 工具 + 安全边界",
+        "en": "Computer use + tools + safety boundaries"
+      },
+      "url": "https://www.anthropic.com/news/developing-computer-use",
+      "status": "reference"
+    },
+    {
+      "name": "Amazon",
+      "products": "Nova Act、Bedrock AgentCore Browser、Buy for Me",
+      "route": {
+        "zh": "动作模型 + 隔离浏览器",
+        "en": "Action model + isolated browser"
+      },
+      "url": "https://aws.amazon.com/blogs/aws/build-reliable-ai-agents-for-ui-workflow-automation-with-amazon-nova-act-now-generally-available/",
+      "status": "reference"
+    },
+    {
+      "name": "Alibaba",
+      "products": "Tongyi DeepResearch、WebDancer/WebSailor、Page Agent、AgentBay",
+      "route": {
+        "zh": "深度研究训练 + 浏览器执行",
+        "en": "Deep-research training + browser execution"
+      },
+      "url": "https://github.com/Alibaba-NLP/DeepResearch",
+      "status": "reference"
+    },
+    {
+      "name": "Tencent",
+      "products": "BrowserSkill、QQ 浏览器 AI/QBot、Yunque DeepResearch、WebEvolver",
+      "route": {
+        "zh": "登录态浏览器连接 + 研究编排",
+        "en": "Signed-in browser connection + research orchestration"
+      },
+      "url": "https://github.com/Tencent/BrowserSkill",
+      "status": "reference"
+    },
+    {
+      "name": "Meta",
+      "products": "Muse / Muse Secure VM、ARE、OpenApps、Gaia2",
+      "route": {
+        "zh": "隔离运行时 + 动态环境评测",
+        "en": "Isolated runtime + dynamic-environment evaluation"
+      },
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "status": "reference"
+    },
+    {
+      "name": "Apple",
+      "products": "Safari MCP、Ferret-UI 2 / Ferret-UI Lite、Weblica",
+      "route": {
+        "zh": "端侧 UI 理解 + 可复现环境",
+        "en": "On-device UI understanding + reproducible environments"
+      },
+      "url": "https://machinelearning.apple.com/research/weblica-visual-web-agents",
+      "status": "reference"
+    }
+  ],
+  "documents": []
+}

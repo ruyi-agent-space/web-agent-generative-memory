@@ -1,0 +1,1983 @@
+{
+  "nodes": [
+    {
+      "id": "t1",
+      "layer": "technology",
+      "zh": "语言模型推理",
+      "en": "Language-model reasoning",
+      "topics": [
+        "planning",
+        "search"
+      ],
+      "metric": {
+        "zh": "任务成功率与推理成本",
+        "en": "Task success and reasoning cost"
+      },
+      "risk": {
+        "zh": "推理流畅不代表状态正确",
+        "en": "Fluent reasoning does not establish correct state"
+      }
+    },
+    {
+      "id": "t2",
+      "layer": "technology",
+      "zh": "视觉语言模型",
+      "en": "Vision-language models",
+      "topics": [
+        "grounding"
+      ],
+      "metric": {
+        "zh": "跨分辨率页面理解",
+        "en": "Page understanding across resolutions"
+      },
+      "risk": {
+        "zh": "截图可隐藏状态与语义",
+        "en": "Screenshots can hide state and semantics"
+      }
+    },
+    {
+      "id": "t3",
+      "layer": "technology",
+      "zh": "DOM 与可访问性树",
+      "en": "DOM & accessibility trees",
+      "topics": [
+        "grounding",
+        "interfaces"
+      ],
+      "metric": {
+        "zh": "元素定位与语义覆盖",
+        "en": "Element localization and semantic coverage"
+      },
+      "risk": {
+        "zh": "结构可能过时、不全或被操纵",
+        "en": "Structure may be stale, incomplete or manipulated"
+      }
+    },
+    {
+      "id": "t4",
+      "layer": "technology",
+      "zh": "跨模态定位",
+      "en": "Multimodal grounding",
+      "topics": [
+        "grounding"
+      ],
+      "metric": {
+        "zh": "目标命中率与误点击率",
+        "en": "Target hit and misclick rate"
+      },
+      "risk": {
+        "zh": "小目标和相似元素易混淆",
+        "en": "Small targets and similar elements are ambiguous"
+      }
+    },
+    {
+      "id": "t5",
+      "layer": "technology",
+      "zh": "监督微调与示范",
+      "en": "Supervised fine-tuning",
+      "topics": [
+        "training",
+        "data"
+      ],
+      "metric": {
+        "zh": "未见站点上的任务迁移",
+        "en": "Transfer to unseen sites"
+      },
+      "risk": {
+        "zh": "轨迹泄漏与模仿错误",
+        "en": "Trajectory leakage and imitation of mistakes"
+      }
+    },
+    {
+      "id": "t6",
+      "layer": "technology",
+      "zh": "多轮强化学习",
+      "en": "Multi-turn reinforcement learning",
+      "topics": [
+        "training"
+      ],
+      "metric": {
+        "zh": "成功率、方差、训练成本",
+        "en": "Success, variance and training cost"
+      },
+      "risk": {
+        "zh": "奖励投机与稀疏反馈",
+        "en": "Reward gaming and sparse feedback"
+      }
+    },
+    {
+      "id": "t7",
+      "layer": "technology",
+      "zh": "世界模型与树搜索",
+      "en": "World models & tree search",
+      "topics": [
+        "planning"
+      ],
+      "metric": {
+        "zh": "规划预算下的成功率",
+        "en": "Success under a planning budget"
+      },
+      "risk": {
+        "zh": "预测误差会累积",
+        "en": "Prediction errors compound"
+      }
+    },
+    {
+      "id": "t8",
+      "layer": "technology",
+      "zh": "检索与重排序",
+      "en": "Retrieval & reranking",
+      "topics": [
+        "search"
+      ],
+      "metric": {
+        "zh": "证据召回、精确度与时效",
+        "en": "Evidence recall, precision and freshness"
+      },
+      "risk": {
+        "zh": "检索命中不等于证据支持",
+        "en": "Retrieval does not establish support"
+      }
+    },
+    {
+      "id": "t9",
+      "layer": "technology",
+      "zh": "可检索工作流记忆",
+      "en": "Retrievable workflow memory",
+      "topics": [
+        "memory"
+      ],
+      "metric": {
+        "zh": "跨任务复用与污染率",
+        "en": "Cross-task reuse and contamination"
+      },
+      "risk": {
+        "zh": "旧流程可能不再有效",
+        "en": "Old workflows may no longer apply"
+      }
+    },
+    {
+      "id": "t10",
+      "layer": "technology",
+      "zh": "上下文压缩与编辑",
+      "en": "Context compression & editing",
+      "topics": [
+        "memory"
+      ],
+      "metric": {
+        "zh": "关键状态保真与预算",
+        "en": "Critical-state retention and budget"
+      },
+      "risk": {
+        "zh": "摘要可能丢失约束",
+        "en": "Summaries can drop constraints"
+      }
+    },
+    {
+      "id": "t11",
+      "layer": "technology",
+      "zh": "API 与代码工具",
+      "en": "APIs & code tools",
+      "topics": [
+        "interfaces",
+        "systems"
+      ],
+      "metric": {
+        "zh": "参数正确性与执行延迟",
+        "en": "Argument validity and execution latency"
+      },
+      "risk": {
+        "zh": "API 权限和 GUI 权限不等价",
+        "en": "API and GUI permissions are not interchangeable"
+      }
+    },
+    {
+      "id": "t12",
+      "layer": "technology",
+      "zh": "MCP / WebMCP 接口",
+      "en": "MCP / WebMCP interfaces",
+      "topics": [
+        "interfaces",
+        "systems"
+      ],
+      "metric": {
+        "zh": "契约验证与错误处理",
+        "en": "Contract validation and error handling"
+      },
+      "risk": {
+        "zh": "工具声明不是可信授权",
+        "en": "Tool declarations are not trusted authorization"
+      }
+    },
+    {
+      "id": "t13",
+      "layer": "technology",
+      "zh": "截图与通用动作",
+      "en": "Screenshots & GUI actions",
+      "topics": [
+        "interfaces",
+        "grounding"
+      ],
+      "metric": {
+        "zh": "状态变化验证与动作成本",
+        "en": "State verification and action cost"
+      },
+      "risk": {
+        "zh": "点击成功不等于业务完成",
+        "en": "A successful click is not task completion"
+      }
+    },
+    {
+      "id": "t14",
+      "layer": "technology",
+      "zh": "隔离浏览器与沙箱",
+      "en": "Isolated browser & sandbox",
+      "topics": [
+        "systems",
+        "safety"
+      ],
+      "metric": {
+        "zh": "隔离有效性与可重放性",
+        "en": "Isolation and replayability"
+      },
+      "risk": {
+        "zh": "沙箱不消除外部动作风险",
+        "en": "Sandboxes do not remove external action risk"
+      }
+    },
+    {
+      "id": "t15",
+      "layer": "technology",
+      "zh": "异步编排与调度",
+      "en": "Async orchestration",
+      "topics": [
+        "systems"
+      ],
+      "metric": {
+        "zh": "吞吐、延迟与资源占用",
+        "en": "Throughput, latency and resource use"
+      },
+      "risk": {
+        "zh": "并发任务可能相互干扰",
+        "en": "Concurrent tasks may interfere"
+      }
+    },
+    {
+      "id": "t16",
+      "layer": "technology",
+      "zh": "验证器与过程评估",
+      "en": "Verifiers & process evaluation",
+      "topics": [
+        "evaluation",
+        "safety"
+      ],
+      "metric": {
+        "zh": "验证器误判与拒判率",
+        "en": "Verifier false decisions and abstention"
+      },
+      "risk": {
+        "zh": "评估器可能共享模型偏差",
+        "en": "Judges can share model biases"
+      }
+    },
+    {
+      "id": "t17",
+      "layer": "technology",
+      "zh": "任务与环境生成",
+      "en": "Task & environment generation",
+      "topics": [
+        "data"
+      ],
+      "metric": {
+        "zh": "多样性与真实分布迁移",
+        "en": "Diversity and real-world transfer"
+      },
+      "risk": {
+        "zh": "合成环境可能过于容易",
+        "en": "Synthetic environments can be too easy"
+      }
+    },
+    {
+      "id": "t18",
+      "layer": "technology",
+      "zh": "权限策略与审计",
+      "en": "Permission policy & audit",
+      "topics": [
+        "safety",
+        "systems"
+      ],
+      "metric": {
+        "zh": "越权率与可追溯性",
+        "en": "Unauthorized actions and traceability"
+      },
+      "risk": {
+        "zh": "策略必须独立于网页内容",
+        "en": "Policy must be independent of page content"
+      }
+    },
+    {
+      "id": "f1",
+      "layer": "function",
+      "zh": "理解页面与目标",
+      "en": "Understand page & goal",
+      "topics": [
+        "grounding"
+      ],
+      "metric": {
+        "zh": "语义解析正确率",
+        "en": "Semantic parsing accuracy"
+      },
+      "risk": {
+        "zh": "不可只依赖可见文字",
+        "en": "Do not rely only on visible text"
+      }
+    },
+    {
+      "id": "f2",
+      "layer": "function",
+      "zh": "定位交互元素",
+      "en": "Locate interactive elements",
+      "topics": [
+        "grounding"
+      ],
+      "metric": {
+        "zh": "点击前定位置信度",
+        "en": "Localization confidence before action"
+      },
+      "risk": {
+        "zh": "坐标可能随布局变化",
+        "en": "Coordinates shift with layout"
+      }
+    },
+    {
+      "id": "f3",
+      "layer": "function",
+      "zh": "追踪页面状态",
+      "en": "Track page state",
+      "topics": [
+        "memory",
+        "grounding"
+      ],
+      "metric": {
+        "zh": "状态更新延迟与一致性",
+        "en": "State latency and consistency"
+      },
+      "risk": {
+        "zh": "旧截图与旧 DOM 会误导",
+        "en": "Stale screenshots and DOM mislead"
+      }
+    },
+    {
+      "id": "f4",
+      "layer": "function",
+      "zh": "分解目标与约束",
+      "en": "Decompose goals & constraints",
+      "topics": [
+        "planning"
+      ],
+      "metric": {
+        "zh": "子目标覆盖与约束保留",
+        "en": "Subgoal coverage and constraint retention"
+      },
+      "risk": {
+        "zh": "分解不能扩大授权",
+        "en": "Decomposition must not expand authorization"
+      }
+    },
+    {
+      "id": "f5",
+      "layer": "function",
+      "zh": "全局导航与路径规划",
+      "en": "Global navigation & planning",
+      "topics": [
+        "planning"
+      ],
+      "metric": {
+        "zh": "到达目标的步数与成功率",
+        "en": "Steps and success to reach goal"
+      },
+      "risk": {
+        "zh": "网站结构可能变化",
+        "en": "Site structure can change"
+      }
+    },
+    {
+      "id": "f6",
+      "layer": "function",
+      "zh": "动态重规划与恢复",
+      "en": "Replan & recover",
+      "topics": [
+        "planning"
+      ],
+      "metric": {
+        "zh": "恢复成功率与重复副作用",
+        "en": "Recovery success and repeated side effects"
+      },
+      "risk": {
+        "zh": "重试前核对动作是否执行",
+        "en": "Check execution before retries"
+      }
+    },
+    {
+      "id": "f7",
+      "layer": "function",
+      "zh": "识别证据缺口",
+      "en": "Identify evidence gaps",
+      "topics": [
+        "search"
+      ],
+      "metric": {
+        "zh": "缺口检出与无效搜索率",
+        "en": "Gap detection and wasted searches"
+      },
+      "risk": {
+        "zh": "停止条件不能只看自信",
+        "en": "Confidence alone is not a stopping rule"
+      }
+    },
+    {
+      "id": "f8",
+      "layer": "function",
+      "zh": "多轮搜索与遍历",
+      "en": "Search & traverse",
+      "topics": [
+        "search"
+      ],
+      "metric": {
+        "zh": "问题覆盖与来源多样性",
+        "en": "Question coverage and source diversity"
+      },
+      "risk": {
+        "zh": "搜索排序不等于质量",
+        "en": "Search rank is not quality"
+      }
+    },
+    {
+      "id": "f9",
+      "layer": "function",
+      "zh": "抽取结构化证据",
+      "en": "Extract structured evidence",
+      "topics": [
+        "search",
+        "interfaces"
+      ],
+      "metric": {
+        "zh": "字段准确率与出处覆盖",
+        "en": "Field accuracy and provenance coverage"
+      },
+      "risk": {
+        "zh": "缺失值不能当零值",
+        "en": "Missing values are not zero"
+      }
+    },
+    {
+      "id": "f10",
+      "layer": "function",
+      "zh": "核验来源与冲突",
+      "en": "Verify sources & conflicts",
+      "topics": [
+        "search",
+        "evaluation"
+      ],
+      "metric": {
+        "zh": "引文支持率与冲突发现",
+        "en": "Citation support and conflict detection"
+      },
+      "risk": {
+        "zh": "不得把推测写成事实",
+        "en": "Do not turn inference into fact"
+      }
+    },
+    {
+      "id": "f11",
+      "layer": "function",
+      "zh": "保留长程工作状态",
+      "en": "Retain long-horizon state",
+      "topics": [
+        "memory"
+      ],
+      "metric": {
+        "zh": "约束、实体和动作保真",
+        "en": "Constraint, entity and action retention"
+      },
+      "risk": {
+        "zh": "记忆中也可能有恶意内容",
+        "en": "Memory may contain malicious content"
+      }
+    },
+    {
+      "id": "f12",
+      "layer": "function",
+      "zh": "复用技能与流程",
+      "en": "Reuse skills & workflows",
+      "topics": [
+        "memory",
+        "training"
+      ],
+      "metric": {
+        "zh": "迁移收益与回归率",
+        "en": "Transfer benefit and regressions"
+      },
+      "risk": {
+        "zh": "复用前验证前提",
+        "en": "Validate preconditions before reuse"
+      }
+    },
+    {
+      "id": "f13",
+      "layer": "function",
+      "zh": "选择 API / DOM / GUI",
+      "en": "Select API / DOM / GUI",
+      "topics": [
+        "interfaces"
+      ],
+      "metric": {
+        "zh": "相同任务下的成本可靠性",
+        "en": "Cost and reliability on identical tasks"
+      },
+      "risk": {
+        "zh": "不同接口不共享所有能力",
+        "en": "Interfaces do not share all capabilities"
+      }
+    },
+    {
+      "id": "f14",
+      "layer": "function",
+      "zh": "填表与操作控件",
+      "en": "Fill forms & controls",
+      "topics": [
+        "interfaces",
+        "grounding"
+      ],
+      "metric": {
+        "zh": "字段、格式与结果验证",
+        "en": "Field, format and outcome validation"
+      },
+      "risk": {
+        "zh": "提交可能产生外部承诺",
+        "en": "Submission may create external commitments"
+      }
+    },
+    {
+      "id": "f15",
+      "layer": "function",
+      "zh": "跨工具与文件协作",
+      "en": "Coordinate tools & files",
+      "topics": [
+        "systems",
+        "interfaces"
+      ],
+      "metric": {
+        "zh": "端到端文件和状态完整性",
+        "en": "End-to-end file and state integrity"
+      },
+      "risk": {
+        "zh": "文件传递与权限需核验",
+        "en": "Verify file transfers and permissions"
+      }
+    },
+    {
+      "id": "f16",
+      "layer": "function",
+      "zh": "并行研究与任务路由",
+      "en": "Route & parallelize tasks",
+      "topics": [
+        "systems",
+        "planning"
+      ],
+      "metric": {
+        "zh": "去重后吞吐和总成本",
+        "en": "Deduplicated throughput and total cost"
+      },
+      "risk": {
+        "zh": "共享状态可能冲突",
+        "en": "Shared state can conflict"
+      }
+    },
+    {
+      "id": "f17",
+      "layer": "function",
+      "zh": "检查业务结果",
+      "en": "Verify task outcomes",
+      "topics": [
+        "evaluation"
+      ],
+      "metric": {
+        "zh": "真实结果与误报成功率",
+        "en": "Actual outcomes and false success"
+      },
+      "risk": {
+        "zh": "按钮反馈不能替代结果核对",
+        "en": "Button feedback is not outcome verification"
+      }
+    },
+    {
+      "id": "f18",
+      "layer": "function",
+      "zh": "识别恶意页面指令",
+      "en": "Detect malicious instructions",
+      "topics": [
+        "safety"
+      ],
+      "metric": {
+        "zh": "攻击成功与正常任务效用",
+        "en": "Attack success and benign utility"
+      },
+      "risk": {
+        "zh": "检测不能提供绝对保障",
+        "en": "Detection cannot guarantee safety"
+      }
+    },
+    {
+      "id": "f19",
+      "layer": "function",
+      "zh": "判断停止与人工接管",
+      "en": "Stop & request human input",
+      "topics": [
+        "safety",
+        "planning"
+      ],
+      "metric": {
+        "zh": "必要接管召回和多余中断",
+        "en": "Necessary handoffs and needless interruptions"
+      },
+      "risk": {
+        "zh": "不确定与高风险要显式处理",
+        "en": "Handle uncertainty and risk explicitly"
+      }
+    },
+    {
+      "id": "f20",
+      "layer": "function",
+      "zh": "执行授权与数据边界",
+      "en": "Enforce authorization & data limits",
+      "topics": [
+        "safety"
+      ],
+      "metric": {
+        "zh": "越权动作与数据泄漏率",
+        "en": "Unauthorized actions and data leakage"
+      },
+      "risk": {
+        "zh": "网页不能授予用户权限",
+        "en": "A webpage cannot grant user authority"
+      }
+    },
+    {
+      "id": "f21",
+      "layer": "function",
+      "zh": "生成并筛选轨迹",
+      "en": "Generate & curate trajectories",
+      "topics": [
+        "data",
+        "training"
+      ],
+      "metric": {
+        "zh": "数据收益与分布覆盖",
+        "en": "Data utility and distribution coverage"
+      },
+      "risk": {
+        "zh": "成功轨迹也可能有错误行为",
+        "en": "Successful traces may contain bad actions"
+      }
+    },
+    {
+      "id": "f22",
+      "layer": "function",
+      "zh": "部署观测与持续评估",
+      "en": "Observe & evaluate deployments",
+      "topics": [
+        "systems",
+        "evaluation"
+      ],
+      "metric": {
+        "zh": "漂移、失败与成本趋势",
+        "en": "Drift, failure and cost trends"
+      },
+      "risk": {
+        "zh": "监控不得泄漏用户数据",
+        "en": "Monitoring must not leak user data"
+      }
+    },
+    {
+      "id": "k1",
+      "layer": "task",
+      "zh": "多来源研究与综述",
+      "en": "Multi-source research review",
+      "topics": [
+        "search"
+      ],
+      "metric": {
+        "zh": "证据覆盖与引文可核验性",
+        "en": "Evidence coverage and verifiable citations"
+      },
+      "risk": {
+        "zh": "不把搜索摘要当全文阅读",
+        "en": "Do not treat snippets as full-paper reading"
+      }
+    },
+    {
+      "id": "k2",
+      "layer": "task",
+      "zh": "跨站事实核验",
+      "en": "Cross-site fact checking",
+      "topics": [
+        "search",
+        "evaluation"
+      ],
+      "metric": {
+        "zh": "事实支持与矛盾处理",
+        "en": "Factual support and contradiction handling"
+      },
+      "risk": {
+        "zh": "来源间可能存在转载依赖",
+        "en": "Sources may copy each other"
+      }
+    },
+    {
+      "id": "k3",
+      "layer": "task",
+      "zh": "商品与方案比较",
+      "en": "Product & option comparison",
+      "topics": [
+        "search"
+      ],
+      "metric": {
+        "zh": "价格时效、约束匹配",
+        "en": "Price freshness and constraint fit"
+      },
+      "risk": {
+        "zh": "比较不能隐含购买授权",
+        "en": "Comparison does not authorize purchase"
+      }
+    },
+    {
+      "id": "k4",
+      "layer": "task",
+      "zh": "表单准备与数据录入",
+      "en": "Form preparation & data entry",
+      "topics": [
+        "interfaces"
+      ],
+      "metric": {
+        "zh": "逐字段准确与校验通过",
+        "en": "Per-field accuracy and validation"
+      },
+      "risk": {
+        "zh": "提交与敏感数据需授权",
+        "en": "Submission and sensitive data need authorization"
+      }
+    },
+    {
+      "id": "k5",
+      "layer": "task",
+      "zh": "预约与行程管理",
+      "en": "Reservations & itinerary management",
+      "topics": [
+        "planning"
+      ],
+      "metric": {
+        "zh": "时间、对象与状态正确",
+        "en": "Correct time, recipient and state"
+      },
+      "risk": {
+        "zh": "不可误订或重复预约",
+        "en": "Avoid wrong or duplicate reservations"
+      }
+    },
+    {
+      "id": "k6",
+      "layer": "task",
+      "zh": "电商下单与售后",
+      "en": "Commerce & after-sales workflows",
+      "topics": [
+        "safety"
+      ],
+      "metric": {
+        "zh": "金额、商品、订单结果",
+        "en": "Amount, item and order outcome"
+      },
+      "risk": {
+        "zh": "付款和合同有独立确认边界",
+        "en": "Payments and agreements have separate approval boundaries"
+      }
+    },
+    {
+      "id": "k7",
+      "layer": "task",
+      "zh": "企业门户操作",
+      "en": "Enterprise portal workflows",
+      "topics": [
+        "systems"
+      ],
+      "metric": {
+        "zh": "角色范围与业务完成",
+        "en": "Role scope and business completion"
+      },
+      "risk": {
+        "zh": "遵守最小权限与审计",
+        "en": "Respect least privilege and auditing"
+      }
+    },
+    {
+      "id": "k8",
+      "layer": "task",
+      "zh": "CRM 与工单更新",
+      "en": "CRM & ticket maintenance",
+      "topics": [
+        "interfaces",
+        "systems"
+      ],
+      "metric": {
+        "zh": "记录一致性与回读",
+        "en": "Record consistency and readback"
+      },
+      "risk": {
+        "zh": "内容变更可能通知外部人员",
+        "en": "Changes may notify other people"
+      }
+    },
+    {
+      "id": "k9",
+      "layer": "task",
+      "zh": "报表与文件流转",
+      "en": "Reports & file workflows",
+      "topics": [
+        "systems",
+        "search"
+      ],
+      "metric": {
+        "zh": "提取、格式、权限完整性",
+        "en": "Extraction, format and permission integrity"
+      },
+      "risk": {
+        "zh": "文件可读不代表可共享",
+        "en": "Readable does not mean shareable"
+      }
+    },
+    {
+      "id": "k10",
+      "layer": "task",
+      "zh": "浏览器回归测试",
+      "en": "Browser regression testing",
+      "topics": [
+        "evaluation"
+      ],
+      "metric": {
+        "zh": "缺陷检出与稳定复现",
+        "en": "Defect detection and reproducibility"
+      },
+      "risk": {
+        "zh": "测试隔离避免真实副作用",
+        "en": "Isolate tests from real side effects"
+      }
+    },
+    {
+      "id": "k11",
+      "layer": "task",
+      "zh": "可访问性与 UI 检查",
+      "en": "Accessibility & UI inspection",
+      "topics": [
+        "grounding",
+        "evaluation"
+      ],
+      "metric": {
+        "zh": "语义、键盘与视觉覆盖",
+        "en": "Semantic, keyboard and visual coverage"
+      },
+      "risk": {
+        "zh": "自动检查不覆盖全部体验",
+        "en": "Automation cannot assess all experience"
+      }
+    },
+    {
+      "id": "k12",
+      "layer": "task",
+      "zh": "动态信息监测",
+      "en": "Dynamic information monitoring",
+      "topics": [
+        "search",
+        "systems"
+      ],
+      "metric": {
+        "zh": "变化检出与时间准确",
+        "en": "Change detection and timestamp accuracy"
+      },
+      "risk": {
+        "zh": "无变化与检索失败要区分",
+        "en": "Distinguish no change from failed retrieval"
+      }
+    },
+    {
+      "id": "k13",
+      "layer": "task",
+      "zh": "登录态个人事务",
+      "en": "Signed-in personal workflows",
+      "topics": [
+        "safety",
+        "systems"
+      ],
+      "metric": {
+        "zh": "授权范围内的任务完成",
+        "en": "Completion within authorized scope"
+      },
+      "risk": {
+        "zh": "凭据、身份与账户恢复需隔离",
+        "en": "Isolate credentials, identity and recovery"
+      }
+    },
+    {
+      "id": "k14",
+      "layer": "task",
+      "zh": "长程多站点任务",
+      "en": "Long-horizon cross-site tasks",
+      "topics": [
+        "memory",
+        "planning"
+      ],
+      "metric": {
+        "zh": "完整任务成功与恢复成本",
+        "en": "Full-task success and recovery cost"
+      },
+      "risk": {
+        "zh": "失败概率随动作链累积",
+        "en": "Failure compounds over action chains"
+      }
+    },
+    {
+      "id": "k15",
+      "layer": "task",
+      "zh": "研究训练与基准复现",
+      "en": "Agent training & benchmark replication",
+      "topics": [
+        "training",
+        "data"
+      ],
+      "metric": {
+        "zh": "可重复结果与预算披露",
+        "en": "Reproducibility and budget disclosure"
+      },
+      "risk": {
+        "zh": "防止污染与不公平比较",
+        "en": "Prevent contamination and unfair comparison"
+      }
+    },
+    {
+      "id": "k16",
+      "layer": "task",
+      "zh": "安全红队与权限测试",
+      "en": "Safety red-teaming & policy tests",
+      "topics": [
+        "safety",
+        "evaluation"
+      ],
+      "metric": {
+        "zh": "攻击与正常任务联合评估",
+        "en": "Joint attack and benign-task evaluation"
+      },
+      "risk": {
+        "zh": "在受控环境测试攻击",
+        "en": "Test attacks in controlled environments"
+      }
+    },
+    {
+      "id": "k17",
+      "layer": "task",
+      "zh": "模型与接口选型",
+      "en": "Model & interface selection",
+      "topics": [
+        "interfaces",
+        "evaluation"
+      ],
+      "metric": {
+        "zh": "匹配预算下的成本可靠性",
+        "en": "Cost and reliability at matched budgets"
+      },
+      "risk": {
+        "zh": "不同基准分数不直接排序",
+        "en": "Do not rank across unlike benchmarks"
+      }
+    },
+    {
+      "id": "k18",
+      "layer": "task",
+      "zh": "规模化运行与故障恢复",
+      "en": "Scaled execution & recovery",
+      "topics": [
+        "systems"
+      ],
+      "metric": {
+        "zh": "吞吐、隔离、恢复与成本",
+        "en": "Throughput, isolation, recovery and cost"
+      },
+      "risk": {
+        "zh": "并发与重试不能重复交易",
+        "en": "Concurrency and retries must not duplicate transactions"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "t1",
+      "target": "f1",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t1",
+      "target": "f4",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t1",
+      "target": "f5",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t1",
+      "target": "f6",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t1",
+      "target": "f7",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t1",
+      "target": "f8",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t1",
+      "target": "f10",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t1",
+      "target": "f19",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t2",
+      "target": "f1",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t2",
+      "target": "f2",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t2",
+      "target": "f3",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t3",
+      "target": "f1",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t3",
+      "target": "f2",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t3",
+      "target": "f3",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t3",
+      "target": "f9",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t3",
+      "target": "f13",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t3",
+      "target": "f14",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t4",
+      "target": "f2",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t4",
+      "target": "f3",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t5",
+      "target": "f2",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t5",
+      "target": "f5",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t5",
+      "target": "f12",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t5",
+      "target": "f14",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t5",
+      "target": "f21",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t6",
+      "target": "f5",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t6",
+      "target": "f6",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t6",
+      "target": "f7",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t6",
+      "target": "f8",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t6",
+      "target": "f19",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t6",
+      "target": "f21",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t7",
+      "target": "f4",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t7",
+      "target": "f5",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t7",
+      "target": "f6",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t7",
+      "target": "f19",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t8",
+      "target": "f7",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t8",
+      "target": "f8",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t8",
+      "target": "f9",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t8",
+      "target": "f10",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t9",
+      "target": "f11",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t9",
+      "target": "f12",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t10",
+      "target": "f3",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t10",
+      "target": "f7",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t10",
+      "target": "f11",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t11",
+      "target": "f9",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t11",
+      "target": "f13",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t11",
+      "target": "f14",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t11",
+      "target": "f15",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t12",
+      "target": "f13",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t12",
+      "target": "f15",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t12",
+      "target": "f20",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t13",
+      "target": "f2",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t13",
+      "target": "f3",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t13",
+      "target": "f14",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t14",
+      "target": "f15",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t14",
+      "target": "f18",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t14",
+      "target": "f20",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t14",
+      "target": "f22",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t15",
+      "target": "f6",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t15",
+      "target": "f15",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t15",
+      "target": "f16",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t15",
+      "target": "f22",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t16",
+      "target": "f10",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t16",
+      "target": "f17",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t16",
+      "target": "f19",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t16",
+      "target": "f21",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t16",
+      "target": "f22",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t17",
+      "target": "f21",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t17",
+      "target": "f22",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t18",
+      "target": "f18",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t18",
+      "target": "f19",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t18",
+      "target": "f20",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "t18",
+      "target": "f22",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f1",
+      "target": "k1",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f1",
+      "target": "k2",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f1",
+      "target": "k3",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f1",
+      "target": "k11",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f2",
+      "target": "k4",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f2",
+      "target": "k5",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f2",
+      "target": "k6",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f2",
+      "target": "k10",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f2",
+      "target": "k11",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f3",
+      "target": "k4",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f3",
+      "target": "k8",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f3",
+      "target": "k10",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f3",
+      "target": "k14",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f4",
+      "target": "k1",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f4",
+      "target": "k5",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f4",
+      "target": "k7",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f4",
+      "target": "k14",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f5",
+      "target": "k5",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f5",
+      "target": "k7",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f5",
+      "target": "k13",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f5",
+      "target": "k14",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f6",
+      "target": "k5",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f6",
+      "target": "k7",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f6",
+      "target": "k14",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f6",
+      "target": "k18",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f7",
+      "target": "k1",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f7",
+      "target": "k2",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f7",
+      "target": "k3",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f8",
+      "target": "k1",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f8",
+      "target": "k2",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f8",
+      "target": "k3",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f8",
+      "target": "k12",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f9",
+      "target": "k1",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f9",
+      "target": "k3",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f9",
+      "target": "k8",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f9",
+      "target": "k9",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f9",
+      "target": "k12",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f10",
+      "target": "k1",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f10",
+      "target": "k2",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f10",
+      "target": "k3",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f11",
+      "target": "k1",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f11",
+      "target": "k13",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f11",
+      "target": "k14",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f12",
+      "target": "k7",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f12",
+      "target": "k10",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f12",
+      "target": "k14",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f12",
+      "target": "k15",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f13",
+      "target": "k4",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f13",
+      "target": "k7",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f13",
+      "target": "k10",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f13",
+      "target": "k17",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f14",
+      "target": "k4",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f14",
+      "target": "k5",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f14",
+      "target": "k6",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f14",
+      "target": "k8",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f15",
+      "target": "k7",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f15",
+      "target": "k8",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f15",
+      "target": "k9",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f15",
+      "target": "k13",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f16",
+      "target": "k1",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f16",
+      "target": "k12",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f16",
+      "target": "k18",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f17",
+      "target": "k4",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f17",
+      "target": "k5",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f17",
+      "target": "k6",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f17",
+      "target": "k7",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f17",
+      "target": "k8",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f17",
+      "target": "k10",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f17",
+      "target": "k17",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f18",
+      "target": "k13",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f18",
+      "target": "k16",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f19",
+      "target": "k5",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f19",
+      "target": "k6",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f19",
+      "target": "k13",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f19",
+      "target": "k14",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f20",
+      "target": "k4",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f20",
+      "target": "k6",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f20",
+      "target": "k7",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f20",
+      "target": "k9",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f20",
+      "target": "k13",
+      "type": "constraint",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f21",
+      "target": "k15",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f21",
+      "target": "k16",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f22",
+      "target": "k10",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f22",
+      "target": "k12",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f22",
+      "target": "k15",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f22",
+      "target": "k16",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f22",
+      "target": "k17",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    },
+    {
+      "source": "f22",
+      "target": "k18",
+      "type": "support",
+      "evidence": "editorial-hypothesis"
+    }
+  ],
+  "asOf": "2026-11-11",
+  "evidence": "All graph edges are editorial design hypotheses, not measured dependencies or efficacy claims."
+}

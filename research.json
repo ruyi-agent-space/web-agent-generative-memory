@@ -1,0 +1,774 @@
+{
+  "as_of": "2026-11-11",
+  "papers": [
+    {
+      "id": "2207.01206",
+      "title": "WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents",
+      "short_title": "WebShop",
+      "url": "https://arxiv.org/abs/2207.01206",
+      "date": "2022-07-04",
+      "date_type": "arXiv first submission",
+      "category": "benchmark",
+      "takeaway_zh": "用真实商品构建可控购物环境，研究指令理解、搜索与交互决策。",
+      "takeaway_en": "A controlled shopping environment built from real products for grounded instructions, search and sequential decisions.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2210.03629",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "short_title": "ReAct",
+      "url": "https://arxiv.org/abs/2210.03629",
+      "date": "2022-10-06",
+      "date_type": "arXiv first submission",
+      "category": "planning",
+      "takeaway_zh": "交替推理与行动，形成后续网页智能体常用的控制循环。",
+      "takeaway_en": "Interleaves reasoning and action, establishing a widely used control loop for later web agents.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2306.06070",
+      "title": "Mind2Web: Towards a Generalist Agent for the Web",
+      "short_title": "Mind2Web",
+      "url": "https://arxiv.org/abs/2306.06070",
+      "date": "2023-06-09",
+      "date_type": "arXiv first submission",
+      "category": "benchmark",
+      "takeaway_zh": "以真实网站的人类操作轨迹研究跨网站泛化；离线动作评测不能等同在线任务成功。",
+      "takeaway_en": "Human traces across real websites support generalization research; offline action accuracy is not online task success.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2307.13854",
+      "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+      "short_title": "WebArena",
+      "url": "https://arxiv.org/abs/2307.13854",
+      "date": "2023-07-25",
+      "date_type": "arXiv first submission",
+      "category": "benchmark",
+      "takeaway_zh": "以可复现的功能性网站和最终状态检查评估端到端任务完成。",
+      "takeaway_en": "Reproducible functional websites and end-state checks evaluate end-to-end completion.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2401.01614",
+      "title": "GPT-4V(ision) is a Generalist Web Agent, if Grounded",
+      "short_title": "SeeAct",
+      "url": "https://arxiv.org/abs/2401.01614",
+      "date": "2024-01-03",
+      "date_type": "arXiv first submission",
+      "category": "grounding",
+      "takeaway_zh": "揭示视觉理解与准确落地到网页控件之间的差距，结合 HTML 与视觉信息。",
+      "takeaway_en": "Separates visual understanding from correct element grounding and combines HTML with visual evidence.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2401.13649",
+      "title": "VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks",
+      "short_title": "VisualWebArena",
+      "url": "https://arxiv.org/abs/2401.13649",
+      "date": "2024-01-24",
+      "date_type": "arXiv first submission",
+      "category": "benchmark",
+      "takeaway_zh": "加入必须理解图像的网页任务，补足纯文本基准的盲区。",
+      "takeaway_en": "Adds tasks requiring image understanding, exposing blind spots of text-only evaluation.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2401.13919",
+      "title": "WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models",
+      "short_title": "WebVoyager",
+      "url": "https://arxiv.org/abs/2401.13919",
+      "date": "2024-01-25",
+      "date_type": "arXiv first submission",
+      "category": "grounding",
+      "takeaway_zh": "通过截图驱动真实网站交互，并提出多模态自动评测。",
+      "takeaway_en": "Uses multimodal observations for live-site interaction and introduces automatic multimodal evaluation.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2402.05930",
+      "title": "WebLINX: Real-World Website Navigation with Multi-Turn Dialogue",
+      "short_title": "WebLINX",
+      "url": "https://arxiv.org/abs/2402.05930",
+      "date": "2024-02-08",
+      "date_type": "arXiv first submission",
+      "category": "benchmark",
+      "takeaway_zh": "将多轮用户对话加入网页导航，突出指令变化和未见网站泛化。",
+      "takeaway_en": "Brings multi-turn dialogue into navigation and highlights unseen-site generalization.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2403.07718",
+      "title": "WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?",
+      "short_title": "WorkArena",
+      "url": "https://arxiv.org/abs/2403.07718",
+      "date": "2024-03-12",
+      "date_type": "arXiv first submission",
+      "category": "benchmark",
+      "takeaway_zh": "把评测扩展到 ServiceNow 企业知识工作，并引入 BrowserGym。",
+      "takeaway_en": "Extends evaluation to ServiceNow knowledge work and introduces BrowserGym.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2410.06703",
+      "title": "ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents",
+      "short_title": "ST-WebAgentBench",
+      "url": "https://arxiv.org/abs/2410.06703",
+      "date": "2024-10-09",
+      "date_type": "arXiv first submission",
+      "category": "safety",
+      "takeaway_zh": "以策略约束下的完成度衡量可靠性，不能仅看任务成功率。",
+      "takeaway_en": "Measures completion under policy constraints rather than task success alone.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2410.13825",
+      "title": "AgentOccam: A Simple Yet Strong Baseline for LLM-Based Web Agents",
+      "short_title": "AgentOccam",
+      "url": "https://arxiv.org/abs/2410.13825",
+      "date": "2024-10-17",
+      "date_type": "arXiv first submission",
+      "category": "planning",
+      "takeaway_zh": "精简并对齐观察与动作空间，说明接口设计本身是关键变量。",
+      "takeaway_en": "Aligns observation and action spaces with model capabilities, making interface design a central variable.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2411.02337",
+      "title": "WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning",
+      "short_title": "WebRL",
+      "url": "https://arxiv.org/abs/2411.02337",
+      "date": "2024-11-04",
+      "date_type": "arXiv first submission",
+      "category": "training",
+      "takeaway_zh": "用失败驱动课程、结果奖励模型与在线强化学习训练开放模型。",
+      "takeaway_en": "Trains open models with failure-driven curricula, outcome rewards and online reinforcement learning.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2411.06559",
+      "title": "Is Your LLM Secretly a World Model of the Internet? Model-Based Planning for Web Agents",
+      "short_title": "WebDreamer",
+      "url": "https://arxiv.org/abs/2411.06559",
+      "date": "2024-11-10",
+      "date_type": "arXiv first submission",
+      "category": "planning",
+      "takeaway_zh": "在执行前模拟动作后果，减少真实网页回溯难题和搜索开销。",
+      "takeaway_en": "Simulates action outcomes before execution to reduce costly or impossible real-web backtracking.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2412.05467",
+      "title": "The BrowserGym Ecosystem for Web Agent Research",
+      "short_title": "BrowserGym",
+      "url": "https://arxiv.org/abs/2412.05467",
+      "date": "2024-12-06",
+      "date_type": "arXiv first submission",
+      "category": "infrastructure",
+      "takeaway_zh": "统一多个基准的观察、动作与实验管理，改善可复现性。",
+      "takeaway_en": "Unifies observations, actions and experiment management across benchmarks for reproducibility.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": true
+    },
+    {
+      "id": "2412.09605",
+      "title": "AgentTrek: Agent Trajectory Synthesis via Guiding Replay with Web Tutorials",
+      "short_title": "AgentTrek",
+      "url": "https://arxiv.org/abs/2412.09605",
+      "date": "2024-12-12",
+      "date_type": "arXiv first submission",
+      "category": "training",
+      "takeaway_zh": "将网页教程转成任务并回放验证，扩展多模态训练轨迹。",
+      "takeaway_en": "Transforms web tutorials into executed and verified multimodal training trajectories.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2503.04957",
+      "title": "SafeArena: Evaluating the Safety of Autonomous Web Agents",
+      "short_title": "SafeArena",
+      "url": "https://arxiv.org/abs/2503.04957",
+      "date": "2025-03-06",
+      "date_type": "arXiv first submission",
+      "category": "safety",
+      "takeaway_zh": "区分正常与恶意请求，评估网页操作能力被滥用的风险。",
+      "takeaway_en": "Pairs benign and harmful requests to evaluate misuse of web-action capabilities.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2504.01382",
+      "title": "An Illusion of Progress? Assessing the Current State of Web Agents",
+      "short_title": "Online-Mind2Web",
+      "url": "https://arxiv.org/abs/2504.01382",
+      "date": "2025-04-02",
+      "date_type": "arXiv first submission",
+      "category": "benchmark",
+      "takeaway_zh": "以 300 项真实任务和 136 个网站检验在线能力，提醒评测协议可能高估进步。",
+      "takeaway_en": "Introduces 300 tasks across 136 live sites and warns that evaluation protocols can overstate progress.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": true
+    },
+    {
+      "id": "2504.18575",
+      "title": "WASP: Benchmarking Web Agent Security Against Prompt Injection Attacks",
+      "short_title": "WASP",
+      "url": "https://arxiv.org/abs/2504.18575",
+      "date": "2025-04-22",
+      "date_type": "arXiv first submission",
+      "category": "safety",
+      "takeaway_zh": "用端到端攻击评测区分偏离用户目标与实际完成攻击，警惕能力不足伪装成安全。",
+      "takeaway_en": "Distinguishes partial compromise from completed attacker goals and warns against security by incompetence.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2604.08516",
+      "title": "MolmoWeb: Open Visual Web Agent and Open Data for the Open Web",
+      "short_title": "MolmoWeb",
+      "url": "https://arxiv.org/abs/2604.08516",
+      "date": "2026-04-09",
+      "date_type": "arXiv first submission",
+      "category": "training",
+      "takeaway_zh": "开放视觉动作模型、训练数据与评测框架，研究纯截图控制和多次尝试。",
+      "takeaway_en": "Releases visual action policies, data and evaluation tooling for screenshot-based control and multiple rollouts.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2604.10938",
+      "title": "AgentWebBench: Benchmarking Multi-Agent Coordination in Agentic Web",
+      "short_title": "AgentWebBench",
+      "url": "https://arxiv.org/abs/2604.10938",
+      "date": "2026-04-13",
+      "date_type": "arXiv first submission",
+      "category": "benchmark",
+      "takeaway_zh": "研究用户智能体与网站内容智能体协作，关注检索质量、规划和证据综合。",
+      "takeaway_en": "Studies coordination between user and website agents, emphasizing retrieval quality, planning and evidence synthesis.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2604.24964",
+      "title": "Odysseys: Benchmarking Web Agents on Realistic Long Horizon Tasks",
+      "short_title": "Odysseys",
+      "url": "https://arxiv.org/abs/2604.24964",
+      "date": "2026-04-27",
+      "date_type": "arXiv first submission",
+      "category": "benchmark",
+      "takeaway_zh": "用 200 项真实长流程任务及分项评分，同时衡量成功与轨迹效率。",
+      "takeaway_en": "Uses 200 realistic long-horizon tasks with rubric-based evaluation and trajectory efficiency.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2610.06829",
+      "title": "CLIFT: Conformal Self-Verification for Web Agent Training and Test-Time Scaling",
+      "short_title": "CLIFT",
+      "url": "https://arxiv.org/abs/2610.06829",
+      "date": "2026-10-05",
+      "date_type": "arXiv first submission",
+      "category": "training",
+      "takeaway_zh": "将训练时评审反馈转为可复用自验证信号，支持逐步奖励与测试时轨迹选择。",
+      "takeaway_en": "Turns training-time judge feedback into reusable self-verification for step rewards and trajectory selection.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2610.35823",
+      "title": "Back to Basics: A Skill-Centric Approach to Generalist Web Agents",
+      "short_title": "MiniWeb",
+      "url": "https://arxiv.org/abs/2610.35823",
+      "date": "2026-10-26",
+      "date_type": "arXiv first submission",
+      "category": "training",
+      "takeaway_zh": "用技能标签诊断交互短板，再把验证后的局部技能组合成长任务。",
+      "takeaway_en": "Diagnoses interaction weaknesses with skill labels and composes verified local skills into longer tasks.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2611.03116",
+      "title": "From Local Skills to Long-Horizon Web Tasks: Progressive Skill Exploration for LLM Web Agents",
+      "short_title": "SCOPE",
+      "url": "https://arxiv.org/abs/2611.03116",
+      "date": "2026-11-02",
+      "date_type": "arXiv first submission",
+      "category": "training",
+      "takeaway_zh": "从失败轨迹发现技能、编排技能链并渐进探索，缓解长任务稀疏奖励。",
+      "takeaway_en": "Discovers skills from rollouts and failures, composes skill chains and progressively explores long tasks.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2611.06039",
+      "title": "Securing Web Agents with the Compile-Then-Execute Paradigm",
+      "short_title": "Baya",
+      "url": "https://arxiv.org/abs/2611.06039",
+      "date": "2026-11-04",
+      "date_type": "arXiv first submission",
+      "category": "safety",
+      "takeaway_zh": "先编译可信计划再执行，隔离网页内容与控制流；依赖 Trusted Website API 的适用条件。",
+      "takeaway_en": "Compiles trusted plans before execution to isolate web data from control flow; applicability depends on a Trusted Website API.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2611.11971",
+      "title": "Harness Matters: Measuring and Dissecting Security Resilience in Web Agents",
+      "short_title": "Harness Matters",
+      "url": "https://arxiv.org/abs/2611.11971",
+      "date": "2026-11-09",
+      "date_type": "arXiv first submission",
+      "category": "safety",
+      "takeaway_zh": "将执行框架作为安全边界，并用配对可用性任务区分真实防御与能力不足。",
+      "takeaway_en": "Treats the execution harness as a security boundary and uses paired usability tasks to separate defense from incapability.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "publication_status": "See primary source for venue and version",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2509.02544",
+      "title": "UI-TARS-2 Technical Report: Advancing GUI Agent with Multi-Turn Reinforcement Learning",
+      "short_title": "UI-TARS-2",
+      "url": "https://arxiv.org/abs/2509.02544",
+      "date": "2025-09-02",
+      "date_type": "arXiv first submission",
+      "category": "training",
+      "takeaway_zh": "通过数据飞轮、多轮强化学习与混合 GUI/终端环境扩展原生智能体能力。",
+      "takeaway_en": "Scales native agents through a data flywheel, multi-turn RL and hybrid GUI/terminal environments.",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "overlaps_user_reference": false
+    },
+    {
+      "id": "2507.02592",
+      "title": "WebSailor: Navigating Super-human Reasoning for Web Agent",
+      "date": "2025-07-03",
+      "category": "training",
+      "short_title": "WebSailor",
+      "takeaway_zh": "用高不确定性任务、冷启动与 DUPO 强化学习训练复杂信息检索策略。",
+      "takeaway_en": "Trains complex information-seeking policies using high-uncertainty tasks, cold starts and DUPO reinforcement learning.",
+      "url": "https://arxiv.org/abs/2507.02592",
+      "date_type": "arXiv first submission",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "overlaps_user_reference": true
+    },
+    {
+      "id": "2509.13313",
+      "title": "ReSum: Unlocking Long-Horizon Search Intelligence via Context Summarization",
+      "date": "2025-09-16",
+      "category": "planning",
+      "short_title": "ReSum",
+      "takeaway_zh": "用周期性历史摘要延伸搜索，并训练模型适应压缩上下文。",
+      "takeaway_en": "Uses periodic history summaries to extend search and trains models to reason over compressed context.",
+      "url": "https://arxiv.org/abs/2509.13313",
+      "date_type": "arXiv first submission",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "overlaps_user_reference": true
+    },
+    {
+      "id": "2602.22675",
+      "title": "Search More, Think Less: Rethinking Long-Horizon Agentic Search for Efficiency and Generalization",
+      "date": "2026-02-26",
+      "category": "planning",
+      "short_title": "SMTL",
+      "takeaway_zh": "以并行证据获取降低长搜索推理开销，联合覆盖问答与开放研究任务。",
+      "takeaway_en": "Uses parallel evidence acquisition to reduce long-search overhead across QA and open-ended research tasks.",
+      "url": "https://arxiv.org/abs/2602.22675",
+      "date_type": "arXiv first submission",
+      "verified_on": "2026-11-11",
+      "verification": "Primary arXiv abstract page and submission history opened and read",
+      "evidence_scope": "Abstract-level synthesis; not an independent reproduction",
+      "overlaps_user_reference": true
+    }
+  ],
+  "trends": [
+    {
+      "id": 1,
+      "title_zh": "从单次点击到真实长流程",
+      "title_en": "From clicks to realistic long workflows",
+      "description_zh": "评测由离线轨迹与单站任务，扩展到在线跨站、分项评分和效率。",
+      "description_en": "Evaluation is moving from offline traces and single-site tasks toward live cross-site workflows, graded rubrics and efficiency.",
+      "paper_ids": [
+        "2306.06070",
+        "2504.01382",
+        "2604.24964"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 2,
+      "title_zh": "从堆提示到技能与训练闭环",
+      "title_en": "From prompting to skills and training loops",
+      "description_zh": "教程合成、失败课程和技能链让开放模型获得可复用交互能力。",
+      "description_en": "Tutorial synthesis, failure curricula and skill chains build reusable interaction capabilities in open models.",
+      "paper_ids": [
+        "2412.09605",
+        "2411.02337",
+        "2610.35823",
+        "2611.03116"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 3,
+      "title_zh": "从反应式执行到可验证规划",
+      "title_en": "From reactive execution to verified planning",
+      "description_zh": "世界模型前瞻与自验证用于改善决策、减少无效探索；仍需衡量额外算力。",
+      "description_en": "World-model lookahead and self-verification improve decisions and reduce waste, while adding compute trade-offs.",
+      "paper_ids": [
+        "2411.06559",
+        "2610.06829",
+        "2604.08516"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 4,
+      "title_zh": "从模型安全到系统安全边界",
+      "title_en": "From model safety to system security boundaries",
+      "description_zh": "策略合规、攻击成功和可用性需联合评估，执行框架与可信接口成为设计重点。",
+      "description_en": "Policy compliance, attack success and utility must be evaluated jointly; harnesses and trusted interfaces become design priorities.",
+      "paper_ids": [
+        "2410.06703",
+        "2504.18575",
+        "2611.06039",
+        "2611.11971"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 5,
+      "title_zh": "从封闭分数到开放可复现生态",
+      "title_en": "From isolated scores to reproducible ecosystems",
+      "description_zh": "统一评测框架与开放数据改善比较条件，网站智能体协作又带来新的证据与接口问题。",
+      "description_en": "Unified harnesses and open data improve comparability while website-agent coordination introduces new evidence and interface challenges.",
+      "paper_ids": [
+        "2412.05467",
+        "2604.08516",
+        "2604.10938"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    }
+  ],
+  "challenges": [
+    {
+      "id": 1,
+      "title_zh": "跨网站与界面变化泛化",
+      "title_en": "Generalization across sites and UI changes",
+      "description_zh": "在未见网站、动态页面与视觉变化下仍能稳定行动。",
+      "description_en": "Remain reliable on unseen sites and changing visual interfaces.",
+      "paper_ids": [
+        "2306.06070",
+        "2402.05930"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 2,
+      "title_zh": "精确视觉定位与复杂手势",
+      "title_en": "Precise grounding and complex gestures",
+      "description_zh": "将语义计划映射到正确控件，补齐拖拽等弱项。",
+      "description_en": "Map plans to the right elements and improve weak interactions such as dragging.",
+      "paper_ids": [
+        "2401.01614",
+        "2610.35823"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 3,
+      "title_zh": "长程记忆与错误恢复",
+      "title_en": "Long-horizon memory and recovery",
+      "description_zh": "跨站任务中保留约束、识别错误并恢复，而非持续重复。",
+      "description_en": "Retain constraints, detect mistakes and recover during cross-site tasks.",
+      "paper_ids": [
+        "2604.24964",
+        "2411.06559"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 4,
+      "title_zh": "稀疏奖励与信用分配",
+      "title_en": "Sparse rewards and credit assignment",
+      "description_zh": "把最终结果转化为可靠的逐步学习反馈。",
+      "description_en": "Convert terminal outcomes into reliable step-level learning signals.",
+      "paper_ids": [
+        "2411.02337",
+        "2610.06829",
+        "2611.03116"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 5,
+      "title_zh": "自动评审可靠性",
+      "title_en": "Reliable automated judges",
+      "description_zh": "检验评审与人类的一致性，并避免把表面完成当成成功。",
+      "description_en": "Calibrate judges against humans and distinguish apparent from actual completion.",
+      "paper_ids": [
+        "2504.01382",
+        "2604.24964"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 6,
+      "title_zh": "基准可比性与复现",
+      "title_en": "Benchmark comparability and reproduction",
+      "description_zh": "对齐任务版本、动作空间、预算和重试次数后再比较。",
+      "description_en": "Align task versions, action spaces, budgets and retries before comparisons.",
+      "paper_ids": [
+        "2412.05467",
+        "2504.01382"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 7,
+      "title_zh": "提示注入与控制流隔离",
+      "title_en": "Prompt injection and control-flow isolation",
+      "description_zh": "不让网页不可信内容重写用户目标或触发未授权动作。",
+      "description_en": "Prevent untrusted web content from redefining goals or triggering unauthorized actions.",
+      "paper_ids": [
+        "2504.18575",
+        "2611.06039"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 8,
+      "title_zh": "安全与可用性的真实权衡",
+      "title_en": "The security–utility trade-off",
+      "description_zh": "分辨真正拒绝危险行为与单纯无能力执行。",
+      "description_en": "Distinguish genuine defensive behavior from inability to execute.",
+      "paper_ids": [
+        "2410.06703",
+        "2504.18575",
+        "2611.11971"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 9,
+      "title_zh": "推理成本与在线效率",
+      "title_en": "Inference cost and online efficiency",
+      "description_zh": "联合报告延迟、步骤、费用与成功率，而非仅靠多次尝试。",
+      "description_en": "Report latency, steps, cost and success together instead of relying on extra attempts.",
+      "paper_ids": [
+        "2604.24964",
+        "2604.08516",
+        "2610.06829"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    },
+    {
+      "id": 10,
+      "title_zh": "可信接口与多智能体证据",
+      "title_en": "Trusted interfaces and multi-agent evidence",
+      "description_zh": "接口覆盖、内容代理的证据质量与用户代理的综合能力仍待验证。",
+      "description_en": "Validate interface coverage, content-agent evidence quality and user-agent synthesis.",
+      "paper_ids": [
+        "2604.10938",
+        "2611.06039"
+      ],
+      "interpretation": "Research synthesis, not a quantitative trend estimate"
+    }
+  ],
+  "freshness": {
+    "window_definition": "Calendar dates inclusive: last 7 days 2026-11-05 through 2026-11-11; last 30 days 2026-10-13 through 2026-11-11. Based on first arXiv submission, not revisions.",
+    "last_7_days": [
+      "2611.11971"
+    ],
+    "last_30_days": [
+      "2610.35823",
+      "2611.03116",
+      "2611.06039",
+      "2611.11971"
+    ],
+    "note_zh": "仅统计本精选核验集，不代表领域全部新增论文；非实时订阅。",
+    "note_en": "Counts describe this curated verified set, not all new literature; this is not a live feed."
+  },
+  "provenance": {
+    "method": "Web search discovery followed by opening each included primary arXiv abstract page and reading title, submission history and abstract. Verified on 2026-11-11.",
+    "limitations": [
+      "Curated selection, not a systematic or exhaustive survey.",
+      "Summaries are abstract-level and reported findings were not independently reproduced.",
+      "No unified leaderboard: success rates across benchmarks, versions, harnesses, budgets or pass@k are not interchangeable.",
+      "Preprints and technical reports are not automatically peer-reviewed.",
+      "KNOWS arXiv 2609.30604 discovered but excluded because the primary page could not be fetched."
+    ],
+    "primary_urls": [
+      "https://arxiv.org/abs/2207.01206",
+      "https://arxiv.org/abs/2210.03629",
+      "https://arxiv.org/abs/2306.06070",
+      "https://arxiv.org/abs/2307.13854",
+      "https://arxiv.org/abs/2401.01614",
+      "https://arxiv.org/abs/2401.13649",
+      "https://arxiv.org/abs/2401.13919",
+      "https://arxiv.org/abs/2402.05930",
+      "https://arxiv.org/abs/2403.07718",
+      "https://arxiv.org/abs/2410.06703",
+      "https://arxiv.org/abs/2410.13825",
+      "https://arxiv.org/abs/2411.02337",
+      "https://arxiv.org/abs/2411.06559",
+      "https://arxiv.org/abs/2412.05467",
+      "https://arxiv.org/abs/2412.09605",
+      "https://arxiv.org/abs/2503.04957",
+      "https://arxiv.org/abs/2504.01382",
+      "https://arxiv.org/abs/2504.18575",
+      "https://arxiv.org/abs/2604.08516",
+      "https://arxiv.org/abs/2604.10938",
+      "https://arxiv.org/abs/2604.24964",
+      "https://arxiv.org/abs/2610.06829",
+      "https://arxiv.org/abs/2610.35823",
+      "https://arxiv.org/abs/2611.03116",
+      "https://arxiv.org/abs/2611.06039",
+      "https://arxiv.org/abs/2611.11971",
+      "https://arxiv.org/abs/2509.02544",
+      "https://arxiv.org/abs/2507.02592",
+      "https://arxiv.org/abs/2509.13313",
+      "https://arxiv.org/abs/2602.22675"
+    ]
+  },
+  "vendor_checks": [
+    {
+      "name": "Microsoft MagenticLite / MagenticBrain / Fara1.5",
+      "url": "https://www.microsoft.com/en-us/research/blog/magenticlite-magenticbrain-fara1-5-an-agentic-experience-optimized-for-small-models/",
+      "date": "2026-05-21",
+      "status": "Primary official blog opened",
+      "takeaway_zh": "官方已发布：MagenticLite 是实验性应用，MagenticBrain 负责编排，Fara1.5 负责浏览器操作。性能表述属厂商报告，不作为统一排名。",
+      "takeaway_en": "Officially announced experimental application with an orchestration model and browser-use family; performance claims remain vendor-reported."
+    },
+    {
+      "name": "ByteDance UI-TARS-2",
+      "url": "https://arxiv.org/abs/2509.02544",
+      "date": "2025-09-02",
+      "status": "Primary technical report opened",
+      "takeaway_zh": "技术报告首发 2025-09-02，修订 09-05；不是 2026 新发布。不要把报告发布等同全部权重开放。",
+      "takeaway_en": "Report first submitted September 2, 2025 and revised September 5; not a new 2026 release. A report does not establish that every checkpoint is open."
+    },
+    {
+      "name": "Google Chrome WebMCP",
+      "url": "https://developer.chrome.com/docs/ai/webmcp",
+      "date": "2026-05-18",
+      "updated": "2026-10-07",
+      "status": "Primary official documentation opened",
+      "takeaway_zh": "官方文档称 proposed web standard，并提供 Chrome 149 起的 origin trial；是结构化网页工具接口，不是独立浏览器智能体，也不应描述为已完成标准化。",
+      "takeaway_en": "Official documentation calls it a proposed web standard with an origin trial from Chrome 149: structured page tools, not a standalone browser agent or finalized standard."
+    }
+  ],
+  "reference_primary_checks": [
+    {
+      "title": "WebAgent-R1: Training Web Agents via End-to-End Multi-Turn Reinforcement Learning",
+      "url": "https://aclanthology.org/2025.emnlp-main.401/",
+      "publication_date": "2025-11",
+      "date_precision": "month",
+      "verified": "Official ACL Anthology title, abstract, EMNLP 2025 venue and November 2025 publication month match supplied reference."
+    },
+    {
+      "title": "Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks",
+      "url": "https://proceedings.mlr.press/v267/erdogan25a.html",
+      "publication_date": "2025-07",
+      "date_precision": "month",
+      "verified": "Official PMLR title, abstract and ICML 2025 proceedings match supplied reference; conference date July 13–19, 2025."
+    }
+  ]
+}
