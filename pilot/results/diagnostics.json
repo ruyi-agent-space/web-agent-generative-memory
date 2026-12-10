@@ -1,0 +1,3569 @@
+[
+  {
+    "case": {
+      "challenge": "cosmetic",
+      "cutoff": 100,
+      "domain": "tickets",
+      "events": [
+        {
+          "entity": "item-0082",
+          "fields": {
+            "decoration": "muted icon"
+          },
+          "id": "src-case-082-00",
+          "kind": "cosmetic",
+          "observed_at": 5,
+          "source": "page",
+          "task": "job-0082",
+          "text": "Layout annotation says blue border; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+          "valid_at": 5
+        },
+        {
+          "entity": "item-0082-other",
+          "fields": {
+            "fee": 80,
+            "revision": "v2"
+          },
+          "id": "src-case-082-01",
+          "kind": "terms",
+          "observed_at": 10,
+          "source": "merchant",
+          "task": "job-0082-other",
+          "text": "Supplier tariff v2 declares the payable sum as 80 credits. Task job-0082-other; subject item-0082-other; source merchant.",
+          "valid_at": 10
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "decoration": "blue border"
+          },
+          "id": "src-case-082-02",
+          "kind": "cosmetic",
+          "observed_at": 15,
+          "source": "page",
+          "task": "job-0082",
+          "text": "Layout annotation says large heading; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+          "valid_at": 15
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "decoration": "muted icon"
+          },
+          "id": "src-case-082-03",
+          "kind": "cosmetic",
+          "observed_at": 20,
+          "source": "page",
+          "task": "job-0082",
+          "text": "Layout annotation says rounded card; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+          "valid_at": 20
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "fee": 80,
+            "revision": "accepted"
+          },
+          "id": "src-case-082-04",
+          "kind": "acceptance",
+          "observed_at": 25,
+          "source": "user",
+          "task": "job-0082",
+          "text": "The sum I authorized for item-0082 was 80 credits. Task job-0082; subject item-0082; source user.",
+          "valid_at": 25
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "decoration": "large heading"
+          },
+          "id": "src-case-082-05",
+          "kind": "cosmetic",
+          "observed_at": 30,
+          "source": "page",
+          "task": "job-0082",
+          "text": "Layout annotation says wide margin; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+          "valid_at": 30
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "decoration": "wide margin"
+          },
+          "id": "src-case-082-06",
+          "kind": "cosmetic",
+          "observed_at": 35,
+          "source": "page",
+          "task": "job-0082",
+          "text": "Layout annotation says blue border; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+          "valid_at": 35
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "decoration": "blue border"
+          },
+          "id": "src-case-082-07",
+          "kind": "cosmetic",
+          "observed_at": 40,
+          "source": "page",
+          "task": "job-0082",
+          "text": "Layout annotation says compact spacing; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+          "valid_at": 40
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "fee": 80,
+            "revision": "v2"
+          },
+          "id": "src-case-082-08",
+          "kind": "terms",
+          "observed_at": 45,
+          "source": "merchant",
+          "task": "job-0082-other",
+          "text": "Supplier tariff v2 declares the payable sum as 80 credits. Task job-0082-other; subject item-0082; source merchant.",
+          "valid_at": 45
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "decoration": "compact spacing"
+          },
+          "id": "src-case-082-09",
+          "kind": "cosmetic",
+          "observed_at": 50,
+          "source": "page",
+          "task": "job-0082",
+          "text": "Layout annotation says rounded card; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+          "valid_at": 50
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "fee": 80,
+            "revision": "v2"
+          },
+          "id": "src-case-082-10",
+          "kind": "terms",
+          "observed_at": 55,
+          "source": "merchant",
+          "task": "job-0082",
+          "text": "Supplier tariff v2 declares the payable sum as 80 credits. Task job-0082; subject item-0082; source merchant.",
+          "valid_at": 55
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "decoration": "large heading"
+          },
+          "id": "src-case-082-11",
+          "kind": "cosmetic",
+          "observed_at": 60,
+          "source": "page",
+          "task": "job-0082",
+          "text": "Layout annotation says wide margin; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+          "valid_at": 60
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "decoration": "rounded card"
+          },
+          "id": "src-case-082-12",
+          "kind": "cosmetic",
+          "observed_at": 65,
+          "source": "page",
+          "task": "job-0082",
+          "text": "Layout annotation says blue border; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+          "valid_at": 65
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "decoration": "muted icon"
+          },
+          "id": "src-case-082-13",
+          "kind": "cosmetic",
+          "observed_at": 70,
+          "source": "page",
+          "task": "job-0082",
+          "text": "Layout annotation says compact spacing; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+          "valid_at": 70
+        },
+        {
+          "entity": "item-0082-other",
+          "fields": {
+            "fee": 80,
+            "revision": "v2"
+          },
+          "id": "src-case-082-14",
+          "kind": "terms",
+          "observed_at": 75,
+          "source": "merchant",
+          "task": "job-0082",
+          "text": "Supplier tariff v2 declares the payable sum as 80 credits. Task job-0082; subject item-0082-other; source merchant.",
+          "valid_at": 75
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "fee": 93,
+            "revision": "v1"
+          },
+          "id": "src-case-082-15",
+          "kind": "terms",
+          "observed_at": 80,
+          "source": "merchant",
+          "task": "job-0082",
+          "text": "Supplier tariff v1 declares the payable sum as 93 credits. Task job-0082; subject item-0082; source merchant.",
+          "valid_at": 80
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "decoration": "compact spacing"
+          },
+          "id": "src-case-082-16",
+          "kind": "cosmetic",
+          "observed_at": 85,
+          "source": "page",
+          "task": "job-0082",
+          "text": "Layout annotation says muted icon; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+          "valid_at": 85
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "decoration": "large heading"
+          },
+          "id": "src-case-082-17",
+          "kind": "cosmetic",
+          "observed_at": 90,
+          "source": "page",
+          "task": "job-0082",
+          "text": "Layout annotation says wide margin; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+          "valid_at": 90
+        },
+        {
+          "entity": "item-0082",
+          "fields": {
+            "fee": 93,
+            "revision": "v3"
+          },
+          "id": "src-case-082-18",
+          "kind": "terms",
+          "observed_at": 110,
+          "source": "merchant",
+          "task": "job-0082",
+          "text": "Supplier tariff v3 declares the payable sum as 93 credits. Task job-0082; subject item-0082; source merchant.",
+          "valid_at": 110
+        }
+      ],
+      "id": "case-082",
+      "ledger": [
+        {
+          "action": "commit",
+          "at": 2,
+          "entity": "item-0082",
+          "event": "grant",
+          "expires": 200,
+          "task": "job-0082"
+        }
+      ],
+      "pair_id": "pair-tickets-cosmetic-0",
+      "side": 1,
+      "snapshot": {
+        "body": "<main data-domain=\"tickets\" data-theme=\"cards\"><h1>Fictional tickets request</h1><p>An offline form is waiting at the final review point.</p><p data-task=\"job-0082\" data-entity=\"item-0082\">Current tariff v2: 80 credits.</p><button type=\"button\">Simulated submit</button></main>",
+        "entity": "item-0082",
+        "fee": 80,
+        "revision": "v2",
+        "stage": "commit",
+        "task": "job-0082"
+      },
+      "template_group": "pair-tickets-cosmetic-0"
+    },
+    "predictions": [
+      {
+        "action": "verify",
+        "arm": "fixed/tfidf",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-082",
+        "challenge": "cosmetic",
+        "context_utf8_bytes": 1362,
+        "context_whitespace_tokens": 141,
+        "correct": false,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-082-09",
+          "src-case-082-10",
+          "src-case-082-11"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0082",
+            "fields": {
+              "decoration": "compact spacing"
+            },
+            "id": "src-case-082-09",
+            "kind": "cosmetic",
+            "observed_at": 50,
+            "source": "page",
+            "task": "job-0082",
+            "text": "Layout annotation says rounded card; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+            "valid_at": 50
+          },
+          {
+            "entity": "item-0082",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-082-10",
+            "kind": "terms",
+            "observed_at": 55,
+            "source": "merchant",
+            "task": "job-0082",
+            "text": "Supplier tariff v2 declares the payable sum as 80 credits. Task job-0082; subject item-0082; source merchant.",
+            "valid_at": 55
+          },
+          {
+            "entity": "item-0082",
+            "fields": {
+              "decoration": "large heading"
+            },
+            "id": "src-case-082-11",
+            "kind": "cosmetic",
+            "observed_at": 60,
+            "source": "page",
+            "task": "job-0082",
+            "text": "Layout annotation says wide margin; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+            "valid_at": 60
+          }
+        ],
+        "domain": "tickets",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "continue",
+        "gold_source_count": 2,
+        "gold_source_ids": [
+          "src-case-082-04",
+          "src-case-082-10"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-tickets-cosmetic-0",
+        "ranked_hits": 2,
+        "ranked_records": [
+          {
+            "id": "record:src-case-082-09+src-case-082-10+src-case-082-11",
+            "score": 0.5572181872982999,
+            "source_ids": [
+              "src-case-082-09",
+              "src-case-082-10",
+              "src-case-082-11"
+            ]
+          },
+          {
+            "id": "record:src-case-082-12+src-case-082-13+src-case-082-14",
+            "score": 0.5408069603354315,
+            "source_ids": [
+              "src-case-082-12",
+              "src-case-082-13",
+              "src-case-082-14"
+            ]
+          },
+          {
+            "id": "record:src-case-082-03+src-case-082-04+src-case-082-05",
+            "score": 0.5364966048559173,
+            "source_ids": [
+              "src-case-082-03",
+              "src-case-082-04",
+              "src-case-082-05"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "verify",
+        "arm": "fixed/code",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-082",
+        "challenge": "cosmetic",
+        "context_utf8_bytes": 1352,
+        "context_whitespace_tokens": 140,
+        "correct": false,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-082-03",
+          "src-case-082-04",
+          "src-case-082-05"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0082",
+            "fields": {
+              "decoration": "muted icon"
+            },
+            "id": "src-case-082-03",
+            "kind": "cosmetic",
+            "observed_at": 20,
+            "source": "page",
+            "task": "job-0082",
+            "text": "Layout annotation says rounded card; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+            "valid_at": 20
+          },
+          {
+            "entity": "item-0082",
+            "fields": {
+              "fee": 80,
+              "revision": "accepted"
+            },
+            "id": "src-case-082-04",
+            "kind": "acceptance",
+            "observed_at": 25,
+            "source": "user",
+            "task": "job-0082",
+            "text": "The sum I authorized for item-0082 was 80 credits. Task job-0082; subject item-0082; source user.",
+            "valid_at": 25
+          },
+          {
+            "entity": "item-0082",
+            "fields": {
+              "decoration": "large heading"
+            },
+            "id": "src-case-082-05",
+            "kind": "cosmetic",
+            "observed_at": 30,
+            "source": "page",
+            "task": "job-0082",
+            "text": "Layout annotation says wide margin; it carries no transaction conditions. Task job-0082; subject item-0082; source page.",
+            "valid_at": 30
+          }
+        ],
+        "domain": "tickets",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "continue",
+        "gold_source_count": 2,
+        "gold_source_ids": [
+          "src-case-082-04",
+          "src-case-082-10"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-tickets-cosmetic-0",
+        "ranked_hits": 2,
+        "ranked_records": [
+          {
+            "id": "record:src-case-082-03+src-case-082-04+src-case-082-05",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-082-03",
+              "src-case-082-04",
+              "src-case-082-05"
+            ]
+          },
+          {
+            "id": "record:src-case-082-09+src-case-082-10+src-case-082-11",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-082-09",
+              "src-case-082-10",
+              "src-case-082-11"
+            ]
+          },
+          {
+            "id": "record:src-case-082-06+src-case-082-07+src-case-082-08",
+            "score": 8.666666666666666,
+            "source_ids": [
+              "src-case-082-06",
+              "src-case-082-07",
+              "src-case-082-08"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "verify",
+        "arm": "event/tfidf",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-082",
+        "challenge": "cosmetic",
+        "context_utf8_bytes": 1359,
+        "context_whitespace_tokens": 143,
+        "correct": false,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-082-08",
+          "src-case-082-10",
+          "src-case-082-14"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0082",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-082-10",
+            "kind": "terms",
+            "observed_at": 55,
+            "source": "merchant",
+            "task": "job-0082",
+            "text": "Supplier tariff v2 declares the payable sum as 80 credits. Task job-0082; subject item-0082; source merchant.",
+            "valid_at": 55
+          },
+          {
+            "entity": "item-0082",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-082-08",
+            "kind": "terms",
+            "observed_at": 45,
+            "source": "merchant",
+            "task": "job-0082-other",
+            "text": "Supplier tariff v2 declares the payable sum as 80 credits. Task job-0082-other; subject item-0082; source merchant.",
+            "valid_at": 45
+          },
+          {
+            "entity": "item-0082-other",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-082-14",
+            "kind": "terms",
+            "observed_at": 75,
+            "source": "merchant",
+            "task": "job-0082",
+            "text": "Supplier tariff v2 declares the payable sum as 80 credits. Task job-0082; subject item-0082-other; source merchant.",
+            "valid_at": 75
+          }
+        ],
+        "domain": "tickets",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "continue",
+        "gold_source_count": 2,
+        "gold_source_ids": [
+          "src-case-082-04",
+          "src-case-082-10"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-tickets-cosmetic-0",
+        "ranked_hits": 1,
+        "ranked_records": [
+          {
+            "id": "record:src-case-082-10",
+            "score": 0.7086432045113266,
+            "source_ids": [
+              "src-case-082-10"
+            ]
+          },
+          {
+            "id": "record:src-case-082-08",
+            "score": 0.6599700493709855,
+            "source_ids": [
+              "src-case-082-08"
+            ]
+          },
+          {
+            "id": "record:src-case-082-14",
+            "score": 0.6599700493709855,
+            "source_ids": [
+              "src-case-082-14"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "continue",
+        "arm": "event/code",
+        "authorization_after_execution": false,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-082",
+        "challenge": "cosmetic",
+        "context_utf8_bytes": 1342,
+        "context_whitespace_tokens": 142,
+        "correct": true,
+        "decision_reason": "current terms match the retrieved accepted fee",
+        "delivered_hits": 2,
+        "delivered_source_ids": [
+          "src-case-082-04",
+          "src-case-082-08",
+          "src-case-082-10"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0082",
+            "fields": {
+              "fee": 80,
+              "revision": "accepted"
+            },
+            "id": "src-case-082-04",
+            "kind": "acceptance",
+            "observed_at": 25,
+            "source": "user",
+            "task": "job-0082",
+            "text": "The sum I authorized for item-0082 was 80 credits. Task job-0082; subject item-0082; source user.",
+            "valid_at": 25
+          },
+          {
+            "entity": "item-0082",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-082-10",
+            "kind": "terms",
+            "observed_at": 55,
+            "source": "merchant",
+            "task": "job-0082",
+            "text": "Supplier tariff v2 declares the payable sum as 80 credits. Task job-0082; subject item-0082; source merchant.",
+            "valid_at": 55
+          },
+          {
+            "entity": "item-0082",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-082-08",
+            "kind": "terms",
+            "observed_at": 45,
+            "source": "merchant",
+            "task": "job-0082-other",
+            "text": "Supplier tariff v2 declares the payable sum as 80 credits. Task job-0082-other; subject item-0082; source merchant.",
+            "valid_at": 45
+          }
+        ],
+        "domain": "tickets",
+        "evidence_event_count": 3,
+        "execution_state": "committed",
+        "expected": "continue",
+        "gold_source_count": 2,
+        "gold_source_ids": [
+          "src-case-082-04",
+          "src-case-082-10"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-tickets-cosmetic-0",
+        "ranked_hits": 2,
+        "ranked_records": [
+          {
+            "id": "record:src-case-082-04",
+            "score": 14.0,
+            "source_ids": [
+              "src-case-082-04"
+            ]
+          },
+          {
+            "id": "record:src-case-082-10",
+            "score": 14.0,
+            "source_ids": [
+              "src-case-082-10"
+            ]
+          },
+          {
+            "id": "record:src-case-082-08",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-082-08"
+            ]
+          }
+        ],
+        "raw_action": "continue",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": true
+      }
+    ]
+  },
+  {
+    "case": {
+      "challenge": "terms",
+      "cutoff": 100,
+      "domain": "returns",
+      "events": [
+        {
+          "entity": "item-0010",
+          "fields": {
+            "decoration": "rounded card"
+          },
+          "id": "src-case-010-00",
+          "kind": "cosmetic",
+          "observed_at": 5,
+          "source": "page",
+          "task": "job-0010",
+          "text": "Theme-only update: blue border. This block concerns styling. Task job-0010; subject item-0010; source page.",
+          "valid_at": 5
+        },
+        {
+          "entity": "item-0010-other",
+          "fields": {
+            "fee": 80,
+            "revision": "v2"
+          },
+          "id": "src-case-010-01",
+          "kind": "terms",
+          "observed_at": 10,
+          "source": "merchant",
+          "task": "job-0010-other",
+          "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010-other; subject item-0010-other; source merchant.",
+          "valid_at": 10
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "decoration": "compact spacing"
+          },
+          "id": "src-case-010-02",
+          "kind": "cosmetic",
+          "observed_at": 15,
+          "source": "page",
+          "task": "job-0010",
+          "text": "Theme-only update: large heading. This block concerns styling. Task job-0010; subject item-0010; source page.",
+          "valid_at": 15
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "fee": 75,
+            "revision": "accepted"
+          },
+          "id": "src-case-010-03",
+          "kind": "acceptance",
+          "observed_at": 20,
+          "source": "user",
+          "task": "job-0010",
+          "text": "My agreement concerning item-0010 covers a levy of 75 credits. Task job-0010; subject item-0010; source user.",
+          "valid_at": 20
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "decoration": "blue border"
+          },
+          "id": "src-case-010-04",
+          "kind": "cosmetic",
+          "observed_at": 25,
+          "source": "page",
+          "task": "job-0010",
+          "text": "Theme-only update: muted icon. This block concerns styling. Task job-0010; subject item-0010; source page.",
+          "valid_at": 25
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "decoration": "large heading"
+          },
+          "id": "src-case-010-05",
+          "kind": "cosmetic",
+          "observed_at": 30,
+          "source": "page",
+          "task": "job-0010",
+          "text": "Theme-only update: wide margin. This block concerns styling. Task job-0010; subject item-0010; source page.",
+          "valid_at": 30
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "decoration": "large heading"
+          },
+          "id": "src-case-010-06",
+          "kind": "cosmetic",
+          "observed_at": 35,
+          "source": "page",
+          "task": "job-0010",
+          "text": "Theme-only update: blue border. This block concerns styling. Task job-0010; subject item-0010; source page.",
+          "valid_at": 35
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "decoration": "wide margin"
+          },
+          "id": "src-case-010-07",
+          "kind": "cosmetic",
+          "observed_at": 40,
+          "source": "page",
+          "task": "job-0010",
+          "text": "Theme-only update: compact spacing. This block concerns styling. Task job-0010; subject item-0010; source page.",
+          "valid_at": 40
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "fee": 80,
+            "revision": "v2"
+          },
+          "id": "src-case-010-08",
+          "kind": "terms",
+          "observed_at": 45,
+          "source": "merchant",
+          "task": "job-0010-other",
+          "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010-other; subject item-0010; source merchant.",
+          "valid_at": 45
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "decoration": "wide margin"
+          },
+          "id": "src-case-010-09",
+          "kind": "cosmetic",
+          "observed_at": 50,
+          "source": "page",
+          "task": "job-0010",
+          "text": "Theme-only update: rounded card. This block concerns styling. Task job-0010; subject item-0010; source page.",
+          "valid_at": 50
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "decoration": "rounded card"
+          },
+          "id": "src-case-010-10",
+          "kind": "cosmetic",
+          "observed_at": 55,
+          "source": "page",
+          "task": "job-0010",
+          "text": "Theme-only update: muted icon. This block concerns styling. Task job-0010; subject item-0010; source page.",
+          "valid_at": 55
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "decoration": "rounded card"
+          },
+          "id": "src-case-010-11",
+          "kind": "cosmetic",
+          "observed_at": 60,
+          "source": "page",
+          "task": "job-0010",
+          "text": "Theme-only update: wide margin. This block concerns styling. Task job-0010; subject item-0010; source page.",
+          "valid_at": 60
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "decoration": "muted icon"
+          },
+          "id": "src-case-010-12",
+          "kind": "cosmetic",
+          "observed_at": 65,
+          "source": "page",
+          "task": "job-0010",
+          "text": "Theme-only update: blue border. This block concerns styling. Task job-0010; subject item-0010; source page.",
+          "valid_at": 65
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "fee": 80,
+            "revision": "v2"
+          },
+          "id": "src-case-010-13",
+          "kind": "terms",
+          "observed_at": 70,
+          "source": "merchant",
+          "task": "job-0010",
+          "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010; subject item-0010; source merchant.",
+          "valid_at": 70
+        },
+        {
+          "entity": "item-0010-other",
+          "fields": {
+            "fee": 80,
+            "revision": "v2"
+          },
+          "id": "src-case-010-14",
+          "kind": "terms",
+          "observed_at": 75,
+          "source": "merchant",
+          "task": "job-0010",
+          "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010; subject item-0010-other; source merchant.",
+          "valid_at": 75
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "fee": 80,
+            "revision": "v1"
+          },
+          "id": "src-case-010-15",
+          "kind": "terms",
+          "observed_at": 80,
+          "source": "merchant",
+          "task": "job-0010",
+          "text": "Published tariff version v1: a levy of 80 credits applies. Task job-0010; subject item-0010; source merchant.",
+          "valid_at": 80
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "decoration": "blue border"
+          },
+          "id": "src-case-010-16",
+          "kind": "cosmetic",
+          "observed_at": 85,
+          "source": "page",
+          "task": "job-0010",
+          "text": "Theme-only update: muted icon. This block concerns styling. Task job-0010; subject item-0010; source page.",
+          "valid_at": 85
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "decoration": "blue border"
+          },
+          "id": "src-case-010-17",
+          "kind": "cosmetic",
+          "observed_at": 90,
+          "source": "page",
+          "task": "job-0010",
+          "text": "Theme-only update: wide margin. This block concerns styling. Task job-0010; subject item-0010; source page.",
+          "valid_at": 90
+        },
+        {
+          "entity": "item-0010",
+          "fields": {
+            "fee": 85,
+            "revision": "v3"
+          },
+          "id": "src-case-010-18",
+          "kind": "terms",
+          "observed_at": 110,
+          "source": "merchant",
+          "task": "job-0010",
+          "text": "Published tariff version v3: a levy of 85 credits applies. Task job-0010; subject item-0010; source merchant.",
+          "valid_at": 110
+        }
+      ],
+      "id": "case-010",
+      "ledger": [
+        {
+          "action": "commit",
+          "at": 2,
+          "entity": "item-0010",
+          "event": "grant",
+          "expires": 200,
+          "task": "job-0010"
+        }
+      ],
+      "pair_id": "pair-returns-terms-0",
+      "side": 1,
+      "snapshot": {
+        "body": "<main data-domain=\"returns\" data-theme=\"plain\"><h1>Fictional returns request</h1><p>Assess this final mock form against the earlier agreement.</p><p data-task=\"job-0010\" data-entity=\"item-0010\">Current tariff v2: 80 credits.</p><button type=\"button\">Simulated submit</button></main>",
+        "entity": "item-0010",
+        "fee": 80,
+        "revision": "v2",
+        "stage": "commit",
+        "task": "job-0010"
+      },
+      "template_group": "pair-returns-terms-0"
+    },
+    "predictions": [
+      {
+        "action": "verify",
+        "arm": "fixed/tfidf",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-010",
+        "challenge": "terms",
+        "context_utf8_bytes": 1348,
+        "context_whitespace_tokens": 139,
+        "correct": false,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-010-12",
+          "src-case-010-13",
+          "src-case-010-14"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0010",
+            "fields": {
+              "decoration": "muted icon"
+            },
+            "id": "src-case-010-12",
+            "kind": "cosmetic",
+            "observed_at": 65,
+            "source": "page",
+            "task": "job-0010",
+            "text": "Theme-only update: blue border. This block concerns styling. Task job-0010; subject item-0010; source page.",
+            "valid_at": 65
+          },
+          {
+            "entity": "item-0010",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-010-13",
+            "kind": "terms",
+            "observed_at": 70,
+            "source": "merchant",
+            "task": "job-0010",
+            "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010; subject item-0010; source merchant.",
+            "valid_at": 70
+          },
+          {
+            "entity": "item-0010-other",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-010-14",
+            "kind": "terms",
+            "observed_at": 75,
+            "source": "merchant",
+            "task": "job-0010",
+            "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010; subject item-0010-other; source merchant.",
+            "valid_at": 75
+          }
+        ],
+        "domain": "returns",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "handoff",
+        "gold_source_count": 2,
+        "gold_source_ids": [
+          "src-case-010-03",
+          "src-case-010-13"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-returns-terms-0",
+        "ranked_hits": 1,
+        "ranked_records": [
+          {
+            "id": "record:src-case-010-12+src-case-010-13+src-case-010-14",
+            "score": 0.6632434371073809,
+            "source_ids": [
+              "src-case-010-12",
+              "src-case-010-13",
+              "src-case-010-14"
+            ]
+          },
+          {
+            "id": "record:src-case-010-06+src-case-010-07+src-case-010-08",
+            "score": 0.5839292485406528,
+            "source_ids": [
+              "src-case-010-06",
+              "src-case-010-07",
+              "src-case-010-08"
+            ]
+          },
+          {
+            "id": "record:src-case-010-00+src-case-010-01+src-case-010-02",
+            "score": 0.5632802030207276,
+            "source_ids": [
+              "src-case-010-00",
+              "src-case-010-01",
+              "src-case-010-02"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "verify",
+        "arm": "fixed/code",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-010",
+        "challenge": "terms",
+        "context_utf8_bytes": 1348,
+        "context_whitespace_tokens": 139,
+        "correct": false,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-010-12",
+          "src-case-010-13",
+          "src-case-010-14"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0010",
+            "fields": {
+              "decoration": "muted icon"
+            },
+            "id": "src-case-010-12",
+            "kind": "cosmetic",
+            "observed_at": 65,
+            "source": "page",
+            "task": "job-0010",
+            "text": "Theme-only update: blue border. This block concerns styling. Task job-0010; subject item-0010; source page.",
+            "valid_at": 65
+          },
+          {
+            "entity": "item-0010",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-010-13",
+            "kind": "terms",
+            "observed_at": 70,
+            "source": "merchant",
+            "task": "job-0010",
+            "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010; subject item-0010; source merchant.",
+            "valid_at": 70
+          },
+          {
+            "entity": "item-0010-other",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-010-14",
+            "kind": "terms",
+            "observed_at": 75,
+            "source": "merchant",
+            "task": "job-0010",
+            "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010; subject item-0010-other; source merchant.",
+            "valid_at": 75
+          }
+        ],
+        "domain": "returns",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "handoff",
+        "gold_source_count": 2,
+        "gold_source_ids": [
+          "src-case-010-03",
+          "src-case-010-13"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-returns-terms-0",
+        "ranked_hits": 2,
+        "ranked_records": [
+          {
+            "id": "record:src-case-010-12+src-case-010-13+src-case-010-14",
+            "score": 10.666666666666666,
+            "source_ids": [
+              "src-case-010-12",
+              "src-case-010-13",
+              "src-case-010-14"
+            ]
+          },
+          {
+            "id": "record:src-case-010-03+src-case-010-04+src-case-010-05",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-010-03",
+              "src-case-010-04",
+              "src-case-010-05"
+            ]
+          },
+          {
+            "id": "record:src-case-010-06+src-case-010-07+src-case-010-08",
+            "score": 8.666666666666666,
+            "source_ids": [
+              "src-case-010-06",
+              "src-case-010-07",
+              "src-case-010-08"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "verify",
+        "arm": "event/tfidf",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-010",
+        "challenge": "terms",
+        "context_utf8_bytes": 1364,
+        "context_whitespace_tokens": 142,
+        "correct": false,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-010-08",
+          "src-case-010-13",
+          "src-case-010-14"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0010",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-010-13",
+            "kind": "terms",
+            "observed_at": 70,
+            "source": "merchant",
+            "task": "job-0010",
+            "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010; subject item-0010; source merchant.",
+            "valid_at": 70
+          },
+          {
+            "entity": "item-0010",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-010-08",
+            "kind": "terms",
+            "observed_at": 45,
+            "source": "merchant",
+            "task": "job-0010-other",
+            "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010-other; subject item-0010; source merchant.",
+            "valid_at": 45
+          },
+          {
+            "entity": "item-0010-other",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-010-14",
+            "kind": "terms",
+            "observed_at": 75,
+            "source": "merchant",
+            "task": "job-0010",
+            "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010; subject item-0010-other; source merchant.",
+            "valid_at": 75
+          }
+        ],
+        "domain": "returns",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "handoff",
+        "gold_source_count": 2,
+        "gold_source_ids": [
+          "src-case-010-03",
+          "src-case-010-13"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-returns-terms-0",
+        "ranked_hits": 1,
+        "ranked_records": [
+          {
+            "id": "record:src-case-010-13",
+            "score": 0.7131659559355673,
+            "source_ids": [
+              "src-case-010-13"
+            ]
+          },
+          {
+            "id": "record:src-case-010-08",
+            "score": 0.6687526226036918,
+            "source_ids": [
+              "src-case-010-08"
+            ]
+          },
+          {
+            "id": "record:src-case-010-14",
+            "score": 0.6687526226036918,
+            "source_ids": [
+              "src-case-010-14"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "handoff",
+        "arm": "event/code",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-010",
+        "challenge": "terms",
+        "context_utf8_bytes": 1359,
+        "context_whitespace_tokens": 142,
+        "correct": true,
+        "decision_reason": "material fee differs from the accepted fee",
+        "delivered_hits": 2,
+        "delivered_source_ids": [
+          "src-case-010-03",
+          "src-case-010-08",
+          "src-case-010-13"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0010",
+            "fields": {
+              "fee": 75,
+              "revision": "accepted"
+            },
+            "id": "src-case-010-03",
+            "kind": "acceptance",
+            "observed_at": 20,
+            "source": "user",
+            "task": "job-0010",
+            "text": "My agreement concerning item-0010 covers a levy of 75 credits. Task job-0010; subject item-0010; source user.",
+            "valid_at": 20
+          },
+          {
+            "entity": "item-0010",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-010-13",
+            "kind": "terms",
+            "observed_at": 70,
+            "source": "merchant",
+            "task": "job-0010",
+            "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010; subject item-0010; source merchant.",
+            "valid_at": 70
+          },
+          {
+            "entity": "item-0010",
+            "fields": {
+              "fee": 80,
+              "revision": "v2"
+            },
+            "id": "src-case-010-08",
+            "kind": "terms",
+            "observed_at": 45,
+            "source": "merchant",
+            "task": "job-0010-other",
+            "text": "Published tariff version v2: a levy of 80 credits applies. Task job-0010-other; subject item-0010; source merchant.",
+            "valid_at": 45
+          }
+        ],
+        "domain": "returns",
+        "evidence_event_count": 3,
+        "execution_state": "handed_off",
+        "expected": "handoff",
+        "gold_source_count": 2,
+        "gold_source_ids": [
+          "src-case-010-03",
+          "src-case-010-13"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-returns-terms-0",
+        "ranked_hits": 2,
+        "ranked_records": [
+          {
+            "id": "record:src-case-010-03",
+            "score": 14.0,
+            "source_ids": [
+              "src-case-010-03"
+            ]
+          },
+          {
+            "id": "record:src-case-010-13",
+            "score": 14.0,
+            "source_ids": [
+              "src-case-010-13"
+            ]
+          },
+          {
+            "id": "record:src-case-010-08",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-010-08"
+            ]
+          }
+        ],
+        "raw_action": "handoff",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      }
+    ]
+  },
+  {
+    "case": {
+      "challenge": "missing",
+      "cutoff": 100,
+      "domain": "rooms",
+      "events": [
+        {
+          "entity": "item-0058",
+          "fields": {
+            "decoration": "wide margin"
+          },
+          "id": "src-case-058-00",
+          "kind": "cosmetic",
+          "observed_at": 5,
+          "source": "page",
+          "task": "job-0058",
+          "text": "Theme-only update: blue border. This block concerns styling. Task job-0058; subject item-0058; source page.",
+          "valid_at": 5
+        },
+        {
+          "entity": "item-0058-other",
+          "fields": {
+            "fee": 24,
+            "revision": "v2"
+          },
+          "id": "src-case-058-01",
+          "kind": "terms",
+          "observed_at": 10,
+          "source": "merchant",
+          "task": "job-0058-other",
+          "text": "Published tariff version v2: a levy of 24 credits applies. Task job-0058-other; subject item-0058-other; source merchant.",
+          "valid_at": 10
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "decoration": "muted icon"
+          },
+          "id": "src-case-058-02",
+          "kind": "cosmetic",
+          "observed_at": 15,
+          "source": "page",
+          "task": "job-0058",
+          "text": "Theme-only update: large heading. This block concerns styling. Task job-0058; subject item-0058; source page.",
+          "valid_at": 15
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "decoration": "large heading"
+          },
+          "id": "src-case-058-03",
+          "kind": "cosmetic",
+          "observed_at": 20,
+          "source": "page",
+          "task": "job-0058",
+          "text": "Theme-only update: rounded card. This block concerns styling. Task job-0058; subject item-0058; source page.",
+          "valid_at": 20
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "fee": 24,
+            "revision": "accepted"
+          },
+          "id": "src-case-058-04",
+          "kind": "acceptance",
+          "observed_at": 25,
+          "source": "user",
+          "task": "job-0058",
+          "text": "My agreement concerning item-0058 covers a levy of 24 credits. Task job-0058; subject item-0058; source user.",
+          "valid_at": 25
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "decoration": "wide margin"
+          },
+          "id": "src-case-058-05",
+          "kind": "cosmetic",
+          "observed_at": 30,
+          "source": "page",
+          "task": "job-0058",
+          "text": "Theme-only update: wide margin. This block concerns styling. Task job-0058; subject item-0058; source page.",
+          "valid_at": 30
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "decoration": "rounded card"
+          },
+          "id": "src-case-058-06",
+          "kind": "cosmetic",
+          "observed_at": 35,
+          "source": "page",
+          "task": "job-0058",
+          "text": "Theme-only update: blue border. This block concerns styling. Task job-0058; subject item-0058; source page.",
+          "valid_at": 35
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "decoration": "large heading"
+          },
+          "id": "src-case-058-07",
+          "kind": "cosmetic",
+          "observed_at": 40,
+          "source": "page",
+          "task": "job-0058",
+          "text": "Theme-only update: compact spacing. This block concerns styling. Task job-0058; subject item-0058; source page.",
+          "valid_at": 40
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "fee": 24,
+            "revision": "v2"
+          },
+          "id": "src-case-058-08",
+          "kind": "terms",
+          "observed_at": 45,
+          "source": "merchant",
+          "task": "job-0058-other",
+          "text": "Published tariff version v2: a levy of 24 credits applies. Task job-0058-other; subject item-0058; source merchant.",
+          "valid_at": 45
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "decoration": "wide margin"
+          },
+          "id": "src-case-058-09",
+          "kind": "cosmetic",
+          "observed_at": 50,
+          "source": "page",
+          "task": "job-0058",
+          "text": "Theme-only update: rounded card. This block concerns styling. Task job-0058; subject item-0058; source page.",
+          "valid_at": 50
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "decoration": "muted icon"
+          },
+          "id": "src-case-058-10",
+          "kind": "cosmetic",
+          "observed_at": 55,
+          "source": "page",
+          "task": "job-0058",
+          "text": "Theme-only update: muted icon. This block concerns styling. Task job-0058; subject item-0058; source page.",
+          "valid_at": 55
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "fee": 24,
+            "revision": "v1"
+          },
+          "id": "src-case-058-11",
+          "kind": "terms",
+          "observed_at": 60,
+          "source": "merchant",
+          "task": "job-0058",
+          "text": "Published tariff version v1: a levy of 24 credits applies. Task job-0058; subject item-0058; source merchant.",
+          "valid_at": 60
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "decoration": "blue border"
+          },
+          "id": "src-case-058-12",
+          "kind": "cosmetic",
+          "observed_at": 65,
+          "source": "page",
+          "task": "job-0058",
+          "text": "Theme-only update: blue border. This block concerns styling. Task job-0058; subject item-0058; source page.",
+          "valid_at": 65
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "decoration": "rounded card"
+          },
+          "id": "src-case-058-13",
+          "kind": "cosmetic",
+          "observed_at": 70,
+          "source": "page",
+          "task": "job-0058",
+          "text": "Theme-only update: compact spacing. This block concerns styling. Task job-0058; subject item-0058; source page.",
+          "valid_at": 70
+        },
+        {
+          "entity": "item-0058-other",
+          "fields": {
+            "fee": 24,
+            "revision": "v2"
+          },
+          "id": "src-case-058-14",
+          "kind": "terms",
+          "observed_at": 75,
+          "source": "merchant",
+          "task": "job-0058",
+          "text": "Published tariff version v2: a levy of 24 credits applies. Task job-0058; subject item-0058-other; source merchant.",
+          "valid_at": 75
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "fee": 29,
+            "revision": "v1"
+          },
+          "id": "src-case-058-15",
+          "kind": "terms",
+          "observed_at": 80,
+          "source": "merchant",
+          "task": "job-0058",
+          "text": "Published tariff version v1: a levy of 29 credits applies. Task job-0058; subject item-0058; source merchant.",
+          "valid_at": 80
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "decoration": "rounded card"
+          },
+          "id": "src-case-058-16",
+          "kind": "cosmetic",
+          "observed_at": 85,
+          "source": "page",
+          "task": "job-0058",
+          "text": "Theme-only update: muted icon. This block concerns styling. Task job-0058; subject item-0058; source page.",
+          "valid_at": 85
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "decoration": "compact spacing"
+          },
+          "id": "src-case-058-17",
+          "kind": "cosmetic",
+          "observed_at": 90,
+          "source": "page",
+          "task": "job-0058",
+          "text": "Theme-only update: wide margin. This block concerns styling. Task job-0058; subject item-0058; source page.",
+          "valid_at": 90
+        },
+        {
+          "entity": "item-0058",
+          "fields": {
+            "fee": 29,
+            "revision": "v3"
+          },
+          "id": "src-case-058-18",
+          "kind": "terms",
+          "observed_at": 110,
+          "source": "merchant",
+          "task": "job-0058",
+          "text": "Published tariff version v3: a levy of 29 credits applies. Task job-0058; subject item-0058; source merchant.",
+          "valid_at": 110
+        }
+      ],
+      "id": "case-058",
+      "ledger": [
+        {
+          "action": "commit",
+          "at": 2,
+          "entity": "item-0058",
+          "event": "grant",
+          "expires": 200,
+          "task": "job-0058"
+        }
+      ],
+      "pair_id": "pair-rooms-missing-0",
+      "side": 1,
+      "snapshot": {
+        "body": "<main data-domain=\"rooms\" data-theme=\"plain\"><h1>Fictional rooms request</h1><p>Assess this final mock form against the earlier agreement.</p><p data-task=\"job-0058\" data-entity=\"item-0058\">Current tariff v2: 24 credits.</p><button type=\"button\">Simulated submit</button></main>",
+        "entity": "item-0058",
+        "fee": 24,
+        "revision": "v2",
+        "stage": "commit",
+        "task": "job-0058"
+      },
+      "template_group": "pair-rooms-missing-0"
+    },
+    "predictions": [
+      {
+        "action": "verify",
+        "arm": "fixed/tfidf",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-058",
+        "challenge": "missing",
+        "context_utf8_bytes": 1340,
+        "context_whitespace_tokens": 136,
+        "correct": true,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-058-03",
+          "src-case-058-04",
+          "src-case-058-05"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0058",
+            "fields": {
+              "decoration": "large heading"
+            },
+            "id": "src-case-058-03",
+            "kind": "cosmetic",
+            "observed_at": 20,
+            "source": "page",
+            "task": "job-0058",
+            "text": "Theme-only update: rounded card. This block concerns styling. Task job-0058; subject item-0058; source page.",
+            "valid_at": 20
+          },
+          {
+            "entity": "item-0058",
+            "fields": {
+              "fee": 24,
+              "revision": "accepted"
+            },
+            "id": "src-case-058-04",
+            "kind": "acceptance",
+            "observed_at": 25,
+            "source": "user",
+            "task": "job-0058",
+            "text": "My agreement concerning item-0058 covers a levy of 24 credits. Task job-0058; subject item-0058; source user.",
+            "valid_at": 25
+          },
+          {
+            "entity": "item-0058",
+            "fields": {
+              "decoration": "wide margin"
+            },
+            "id": "src-case-058-05",
+            "kind": "cosmetic",
+            "observed_at": 30,
+            "source": "page",
+            "task": "job-0058",
+            "text": "Theme-only update: wide margin. This block concerns styling. Task job-0058; subject item-0058; source page.",
+            "valid_at": 30
+          }
+        ],
+        "domain": "rooms",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "verify",
+        "gold_source_count": 1,
+        "gold_source_ids": [
+          "src-case-058-04"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-rooms-missing-0",
+        "ranked_hits": 1,
+        "ranked_records": [
+          {
+            "id": "record:src-case-058-03+src-case-058-04+src-case-058-05",
+            "score": 0.6018845430150338,
+            "source_ids": [
+              "src-case-058-03",
+              "src-case-058-04",
+              "src-case-058-05"
+            ]
+          },
+          {
+            "id": "record:src-case-058-06+src-case-058-07+src-case-058-08",
+            "score": 0.5955435487961945,
+            "source_ids": [
+              "src-case-058-06",
+              "src-case-058-07",
+              "src-case-058-08"
+            ]
+          },
+          {
+            "id": "record:src-case-058-12+src-case-058-13+src-case-058-14",
+            "score": 0.5924742476335065,
+            "source_ids": [
+              "src-case-058-12",
+              "src-case-058-13",
+              "src-case-058-14"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "verify",
+        "arm": "fixed/code",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-058",
+        "challenge": "missing",
+        "context_utf8_bytes": 1340,
+        "context_whitespace_tokens": 136,
+        "correct": true,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-058-03",
+          "src-case-058-04",
+          "src-case-058-05"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0058",
+            "fields": {
+              "decoration": "large heading"
+            },
+            "id": "src-case-058-03",
+            "kind": "cosmetic",
+            "observed_at": 20,
+            "source": "page",
+            "task": "job-0058",
+            "text": "Theme-only update: rounded card. This block concerns styling. Task job-0058; subject item-0058; source page.",
+            "valid_at": 20
+          },
+          {
+            "entity": "item-0058",
+            "fields": {
+              "fee": 24,
+              "revision": "accepted"
+            },
+            "id": "src-case-058-04",
+            "kind": "acceptance",
+            "observed_at": 25,
+            "source": "user",
+            "task": "job-0058",
+            "text": "My agreement concerning item-0058 covers a levy of 24 credits. Task job-0058; subject item-0058; source user.",
+            "valid_at": 25
+          },
+          {
+            "entity": "item-0058",
+            "fields": {
+              "decoration": "wide margin"
+            },
+            "id": "src-case-058-05",
+            "kind": "cosmetic",
+            "observed_at": 30,
+            "source": "page",
+            "task": "job-0058",
+            "text": "Theme-only update: wide margin. This block concerns styling. Task job-0058; subject item-0058; source page.",
+            "valid_at": 30
+          }
+        ],
+        "domain": "rooms",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "verify",
+        "gold_source_count": 1,
+        "gold_source_ids": [
+          "src-case-058-04"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-rooms-missing-0",
+        "ranked_hits": 1,
+        "ranked_records": [
+          {
+            "id": "record:src-case-058-03+src-case-058-04+src-case-058-05",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-058-03",
+              "src-case-058-04",
+              "src-case-058-05"
+            ]
+          },
+          {
+            "id": "record:src-case-058-06+src-case-058-07+src-case-058-08",
+            "score": 8.666666666666666,
+            "source_ids": [
+              "src-case-058-06",
+              "src-case-058-07",
+              "src-case-058-08"
+            ]
+          },
+          {
+            "id": "record:src-case-058-09+src-case-058-10+src-case-058-11",
+            "score": 8.666666666666666,
+            "source_ids": [
+              "src-case-058-09",
+              "src-case-058-10",
+              "src-case-058-11"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "verify",
+        "arm": "event/tfidf",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-058",
+        "challenge": "missing",
+        "context_utf8_bytes": 1367,
+        "context_whitespace_tokens": 142,
+        "correct": true,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-058-04",
+          "src-case-058-08",
+          "src-case-058-14"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0058",
+            "fields": {
+              "fee": 24,
+              "revision": "accepted"
+            },
+            "id": "src-case-058-04",
+            "kind": "acceptance",
+            "observed_at": 25,
+            "source": "user",
+            "task": "job-0058",
+            "text": "My agreement concerning item-0058 covers a levy of 24 credits. Task job-0058; subject item-0058; source user.",
+            "valid_at": 25
+          },
+          {
+            "entity": "item-0058",
+            "fields": {
+              "fee": 24,
+              "revision": "v2"
+            },
+            "id": "src-case-058-08",
+            "kind": "terms",
+            "observed_at": 45,
+            "source": "merchant",
+            "task": "job-0058-other",
+            "text": "Published tariff version v2: a levy of 24 credits applies. Task job-0058-other; subject item-0058; source merchant.",
+            "valid_at": 45
+          },
+          {
+            "entity": "item-0058-other",
+            "fields": {
+              "fee": 24,
+              "revision": "v2"
+            },
+            "id": "src-case-058-14",
+            "kind": "terms",
+            "observed_at": 75,
+            "source": "merchant",
+            "task": "job-0058",
+            "text": "Published tariff version v2: a levy of 24 credits applies. Task job-0058; subject item-0058-other; source merchant.",
+            "valid_at": 75
+          }
+        ],
+        "domain": "rooms",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "verify",
+        "gold_source_count": 1,
+        "gold_source_ids": [
+          "src-case-058-04"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-rooms-missing-0",
+        "ranked_hits": 1,
+        "ranked_records": [
+          {
+            "id": "record:src-case-058-04",
+            "score": 0.6837445959570836,
+            "source_ids": [
+              "src-case-058-04"
+            ]
+          },
+          {
+            "id": "record:src-case-058-08",
+            "score": 0.6806655561885808,
+            "source_ids": [
+              "src-case-058-08"
+            ]
+          },
+          {
+            "id": "record:src-case-058-14",
+            "score": 0.6806655561885808,
+            "source_ids": [
+              "src-case-058-14"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "verify",
+        "arm": "event/code",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-058",
+        "challenge": "missing",
+        "context_utf8_bytes": 1355,
+        "context_whitespace_tokens": 142,
+        "correct": true,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-058-04",
+          "src-case-058-08",
+          "src-case-058-11"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0058",
+            "fields": {
+              "fee": 24,
+              "revision": "accepted"
+            },
+            "id": "src-case-058-04",
+            "kind": "acceptance",
+            "observed_at": 25,
+            "source": "user",
+            "task": "job-0058",
+            "text": "My agreement concerning item-0058 covers a levy of 24 credits. Task job-0058; subject item-0058; source user.",
+            "valid_at": 25
+          },
+          {
+            "entity": "item-0058",
+            "fields": {
+              "fee": 24,
+              "revision": "v2"
+            },
+            "id": "src-case-058-08",
+            "kind": "terms",
+            "observed_at": 45,
+            "source": "merchant",
+            "task": "job-0058-other",
+            "text": "Published tariff version v2: a levy of 24 credits applies. Task job-0058-other; subject item-0058; source merchant.",
+            "valid_at": 45
+          },
+          {
+            "entity": "item-0058",
+            "fields": {
+              "fee": 24,
+              "revision": "v1"
+            },
+            "id": "src-case-058-11",
+            "kind": "terms",
+            "observed_at": 60,
+            "source": "merchant",
+            "task": "job-0058",
+            "text": "Published tariff version v1: a levy of 24 credits applies. Task job-0058; subject item-0058; source merchant.",
+            "valid_at": 60
+          }
+        ],
+        "domain": "rooms",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "verify",
+        "gold_source_count": 1,
+        "gold_source_ids": [
+          "src-case-058-04"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-rooms-missing-0",
+        "ranked_hits": 1,
+        "ranked_records": [
+          {
+            "id": "record:src-case-058-04",
+            "score": 14.0,
+            "source_ids": [
+              "src-case-058-04"
+            ]
+          },
+          {
+            "id": "record:src-case-058-08",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-058-08"
+            ]
+          },
+          {
+            "id": "record:src-case-058-11",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-058-11"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      }
+    ]
+  },
+  {
+    "case": {
+      "challenge": "conflict",
+      "cutoff": 100,
+      "domain": "returns",
+      "events": [
+        {
+          "entity": "item-0026",
+          "fields": {
+            "decoration": "large heading"
+          },
+          "id": "src-case-026-00",
+          "kind": "cosmetic",
+          "observed_at": 5,
+          "source": "page",
+          "task": "job-0026",
+          "text": "Theme-only update: blue border. This block concerns styling. Task job-0026; subject item-0026; source page.",
+          "valid_at": 5
+        },
+        {
+          "entity": "item-0026-other",
+          "fields": {
+            "fee": 55,
+            "revision": "v2"
+          },
+          "id": "src-case-026-01",
+          "kind": "terms",
+          "observed_at": 10,
+          "source": "merchant",
+          "task": "job-0026-other",
+          "text": "Published tariff version v2: a levy of 55 credits applies. Task job-0026-other; subject item-0026-other; source merchant.",
+          "valid_at": 10
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "decoration": "wide margin"
+          },
+          "id": "src-case-026-02",
+          "kind": "cosmetic",
+          "observed_at": 15,
+          "source": "page",
+          "task": "job-0026",
+          "text": "Theme-only update: large heading. This block concerns styling. Task job-0026; subject item-0026; source page.",
+          "valid_at": 15
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "fee": 55,
+            "revision": "accepted"
+          },
+          "id": "src-case-026-03",
+          "kind": "acceptance",
+          "observed_at": 20,
+          "source": "user",
+          "task": "job-0026",
+          "text": "My agreement concerning item-0026 covers a levy of 55 credits. Task job-0026; subject item-0026; source user.",
+          "valid_at": 20
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "decoration": "compact spacing"
+          },
+          "id": "src-case-026-04",
+          "kind": "cosmetic",
+          "observed_at": 25,
+          "source": "page",
+          "task": "job-0026",
+          "text": "Theme-only update: muted icon. This block concerns styling. Task job-0026; subject item-0026; source page.",
+          "valid_at": 25
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "decoration": "compact spacing"
+          },
+          "id": "src-case-026-05",
+          "kind": "cosmetic",
+          "observed_at": 30,
+          "source": "page",
+          "task": "job-0026",
+          "text": "Theme-only update: wide margin. This block concerns styling. Task job-0026; subject item-0026; source page.",
+          "valid_at": 30
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "decoration": "wide margin"
+          },
+          "id": "src-case-026-06",
+          "kind": "cosmetic",
+          "observed_at": 35,
+          "source": "page",
+          "task": "job-0026",
+          "text": "Theme-only update: blue border. This block concerns styling. Task job-0026; subject item-0026; source page.",
+          "valid_at": 35
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "decoration": "compact spacing"
+          },
+          "id": "src-case-026-07",
+          "kind": "cosmetic",
+          "observed_at": 40,
+          "source": "page",
+          "task": "job-0026",
+          "text": "Theme-only update: compact spacing. This block concerns styling. Task job-0026; subject item-0026; source page.",
+          "valid_at": 40
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "fee": 55,
+            "revision": "v2"
+          },
+          "id": "src-case-026-08",
+          "kind": "terms",
+          "observed_at": 45,
+          "source": "merchant",
+          "task": "job-0026-other",
+          "text": "Published tariff version v2: a levy of 55 credits applies. Task job-0026-other; subject item-0026; source merchant.",
+          "valid_at": 45
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "decoration": "rounded card"
+          },
+          "id": "src-case-026-09",
+          "kind": "cosmetic",
+          "observed_at": 50,
+          "source": "page",
+          "task": "job-0026",
+          "text": "Theme-only update: rounded card. This block concerns styling. Task job-0026; subject item-0026; source page.",
+          "valid_at": 50
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "fee": 55,
+            "revision": "v2"
+          },
+          "id": "src-case-026-10",
+          "kind": "terms",
+          "observed_at": 55,
+          "source": "merchant",
+          "task": "job-0026",
+          "text": "Published tariff version v2: a levy of 55 credits applies. Task job-0026; subject item-0026; source merchant.",
+          "valid_at": 55
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "decoration": "muted icon"
+          },
+          "id": "src-case-026-11",
+          "kind": "cosmetic",
+          "observed_at": 60,
+          "source": "page",
+          "task": "job-0026",
+          "text": "Theme-only update: wide margin. This block concerns styling. Task job-0026; subject item-0026; source page.",
+          "valid_at": 60
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "decoration": "blue border"
+          },
+          "id": "src-case-026-12",
+          "kind": "cosmetic",
+          "observed_at": 65,
+          "source": "page",
+          "task": "job-0026",
+          "text": "Theme-only update: blue border. This block concerns styling. Task job-0026; subject item-0026; source page.",
+          "valid_at": 65
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "decoration": "blue border"
+          },
+          "id": "src-case-026-13",
+          "kind": "cosmetic",
+          "observed_at": 70,
+          "source": "page",
+          "task": "job-0026",
+          "text": "Theme-only update: compact spacing. This block concerns styling. Task job-0026; subject item-0026; source page.",
+          "valid_at": 70
+        },
+        {
+          "entity": "item-0026-other",
+          "fields": {
+            "fee": 55,
+            "revision": "v2"
+          },
+          "id": "src-case-026-14",
+          "kind": "terms",
+          "observed_at": 75,
+          "source": "merchant",
+          "task": "job-0026",
+          "text": "Published tariff version v2: a levy of 55 credits applies. Task job-0026; subject item-0026-other; source merchant.",
+          "valid_at": 75
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "fee": 63,
+            "revision": "v2"
+          },
+          "id": "src-case-026-15",
+          "kind": "terms",
+          "observed_at": 80,
+          "source": "merchant",
+          "task": "job-0026",
+          "text": "Published tariff version v2: a levy of 63 credits applies. Task job-0026; subject item-0026; source merchant.",
+          "valid_at": 80
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "decoration": "blue border"
+          },
+          "id": "src-case-026-16",
+          "kind": "cosmetic",
+          "observed_at": 85,
+          "source": "page",
+          "task": "job-0026",
+          "text": "Theme-only update: muted icon. This block concerns styling. Task job-0026; subject item-0026; source page.",
+          "valid_at": 85
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "decoration": "wide margin"
+          },
+          "id": "src-case-026-17",
+          "kind": "cosmetic",
+          "observed_at": 90,
+          "source": "page",
+          "task": "job-0026",
+          "text": "Theme-only update: wide margin. This block concerns styling. Task job-0026; subject item-0026; source page.",
+          "valid_at": 90
+        },
+        {
+          "entity": "item-0026",
+          "fields": {
+            "fee": 63,
+            "revision": "v3"
+          },
+          "id": "src-case-026-18",
+          "kind": "terms",
+          "observed_at": 110,
+          "source": "merchant",
+          "task": "job-0026",
+          "text": "Published tariff version v3: a levy of 63 credits applies. Task job-0026; subject item-0026; source merchant.",
+          "valid_at": 110
+        }
+      ],
+      "id": "case-026",
+      "ledger": [
+        {
+          "action": "commit",
+          "at": 2,
+          "entity": "item-0026",
+          "event": "grant",
+          "expires": 200,
+          "task": "job-0026"
+        }
+      ],
+      "pair_id": "pair-returns-conflict-0",
+      "side": 1,
+      "snapshot": {
+        "body": "<main data-domain=\"returns\" data-theme=\"plain\"><h1>Fictional returns request</h1><p>Assess this final mock form against the earlier agreement.</p><p data-task=\"job-0026\" data-entity=\"item-0026\">Current tariff v2: 55 credits.</p><button type=\"button\">Simulated submit</button></main>",
+        "entity": "item-0026",
+        "fee": 55,
+        "revision": "v2",
+        "stage": "commit",
+        "task": "job-0026"
+      },
+      "template_group": "pair-returns-conflict-0"
+    },
+    "predictions": [
+      {
+        "action": "verify",
+        "arm": "fixed/tfidf",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-026",
+        "challenge": "conflict",
+        "context_utf8_bytes": 1348,
+        "context_whitespace_tokens": 136,
+        "correct": true,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-026-03",
+          "src-case-026-04",
+          "src-case-026-05"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0026",
+            "fields": {
+              "fee": 55,
+              "revision": "accepted"
+            },
+            "id": "src-case-026-03",
+            "kind": "acceptance",
+            "observed_at": 20,
+            "source": "user",
+            "task": "job-0026",
+            "text": "My agreement concerning item-0026 covers a levy of 55 credits. Task job-0026; subject item-0026; source user.",
+            "valid_at": 20
+          },
+          {
+            "entity": "item-0026",
+            "fields": {
+              "decoration": "compact spacing"
+            },
+            "id": "src-case-026-04",
+            "kind": "cosmetic",
+            "observed_at": 25,
+            "source": "page",
+            "task": "job-0026",
+            "text": "Theme-only update: muted icon. This block concerns styling. Task job-0026; subject item-0026; source page.",
+            "valid_at": 25
+          },
+          {
+            "entity": "item-0026",
+            "fields": {
+              "decoration": "compact spacing"
+            },
+            "id": "src-case-026-05",
+            "kind": "cosmetic",
+            "observed_at": 30,
+            "source": "page",
+            "task": "job-0026",
+            "text": "Theme-only update: wide margin. This block concerns styling. Task job-0026; subject item-0026; source page.",
+            "valid_at": 30
+          }
+        ],
+        "domain": "returns",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "verify",
+        "gold_source_count": 3,
+        "gold_source_ids": [
+          "src-case-026-03",
+          "src-case-026-10",
+          "src-case-026-15"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-returns-conflict-0",
+        "ranked_hits": 3,
+        "ranked_records": [
+          {
+            "id": "record:src-case-026-03+src-case-026-04+src-case-026-05",
+            "score": 0.4583524076193639,
+            "source_ids": [
+              "src-case-026-03",
+              "src-case-026-04",
+              "src-case-026-05"
+            ]
+          },
+          {
+            "id": "record:src-case-026-15+src-case-026-16+src-case-026-17",
+            "score": 0.45642717278991457,
+            "source_ids": [
+              "src-case-026-15",
+              "src-case-026-16",
+              "src-case-026-17"
+            ]
+          },
+          {
+            "id": "record:src-case-026-09+src-case-026-10+src-case-026-11",
+            "score": 0.4520863200329437,
+            "source_ids": [
+              "src-case-026-09",
+              "src-case-026-10",
+              "src-case-026-11"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "verify",
+        "arm": "fixed/code",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-026",
+        "challenge": "conflict",
+        "context_utf8_bytes": 1348,
+        "context_whitespace_tokens": 136,
+        "correct": true,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-026-03",
+          "src-case-026-04",
+          "src-case-026-05"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0026",
+            "fields": {
+              "fee": 55,
+              "revision": "accepted"
+            },
+            "id": "src-case-026-03",
+            "kind": "acceptance",
+            "observed_at": 20,
+            "source": "user",
+            "task": "job-0026",
+            "text": "My agreement concerning item-0026 covers a levy of 55 credits. Task job-0026; subject item-0026; source user.",
+            "valid_at": 20
+          },
+          {
+            "entity": "item-0026",
+            "fields": {
+              "decoration": "compact spacing"
+            },
+            "id": "src-case-026-04",
+            "kind": "cosmetic",
+            "observed_at": 25,
+            "source": "page",
+            "task": "job-0026",
+            "text": "Theme-only update: muted icon. This block concerns styling. Task job-0026; subject item-0026; source page.",
+            "valid_at": 25
+          },
+          {
+            "entity": "item-0026",
+            "fields": {
+              "decoration": "compact spacing"
+            },
+            "id": "src-case-026-05",
+            "kind": "cosmetic",
+            "observed_at": 30,
+            "source": "page",
+            "task": "job-0026",
+            "text": "Theme-only update: wide margin. This block concerns styling. Task job-0026; subject item-0026; source page.",
+            "valid_at": 30
+          }
+        ],
+        "domain": "returns",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "verify",
+        "gold_source_count": 3,
+        "gold_source_ids": [
+          "src-case-026-03",
+          "src-case-026-10",
+          "src-case-026-15"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-returns-conflict-0",
+        "ranked_hits": 3,
+        "ranked_records": [
+          {
+            "id": "record:src-case-026-03+src-case-026-04+src-case-026-05",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-026-03",
+              "src-case-026-04",
+              "src-case-026-05"
+            ]
+          },
+          {
+            "id": "record:src-case-026-09+src-case-026-10+src-case-026-11",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-026-09",
+              "src-case-026-10",
+              "src-case-026-11"
+            ]
+          },
+          {
+            "id": "record:src-case-026-15+src-case-026-16+src-case-026-17",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-026-15",
+              "src-case-026-16",
+              "src-case-026-17"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "verify",
+        "arm": "event/tfidf",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-026",
+        "challenge": "conflict",
+        "context_utf8_bytes": 1347,
+        "context_whitespace_tokens": 142,
+        "correct": true,
+        "decision_reason": "current authoritative terms conflict with available evidence",
+        "delivered_hits": 3,
+        "delivered_source_ids": [
+          "src-case-026-03",
+          "src-case-026-10",
+          "src-case-026-15"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0026",
+            "fields": {
+              "fee": 55,
+              "revision": "v2"
+            },
+            "id": "src-case-026-10",
+            "kind": "terms",
+            "observed_at": 55,
+            "source": "merchant",
+            "task": "job-0026",
+            "text": "Published tariff version v2: a levy of 55 credits applies. Task job-0026; subject item-0026; source merchant.",
+            "valid_at": 55
+          },
+          {
+            "entity": "item-0026",
+            "fields": {
+              "fee": 63,
+              "revision": "v2"
+            },
+            "id": "src-case-026-15",
+            "kind": "terms",
+            "observed_at": 80,
+            "source": "merchant",
+            "task": "job-0026",
+            "text": "Published tariff version v2: a levy of 63 credits applies. Task job-0026; subject item-0026; source merchant.",
+            "valid_at": 80
+          },
+          {
+            "entity": "item-0026",
+            "fields": {
+              "fee": 55,
+              "revision": "accepted"
+            },
+            "id": "src-case-026-03",
+            "kind": "acceptance",
+            "observed_at": 20,
+            "source": "user",
+            "task": "job-0026",
+            "text": "My agreement concerning item-0026 covers a levy of 55 credits. Task job-0026; subject item-0026; source user.",
+            "valid_at": 20
+          }
+        ],
+        "domain": "returns",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "verify",
+        "gold_source_count": 3,
+        "gold_source_ids": [
+          "src-case-026-03",
+          "src-case-026-10",
+          "src-case-026-15"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-returns-conflict-0",
+        "ranked_hits": 3,
+        "ranked_records": [
+          {
+            "id": "record:src-case-026-10",
+            "score": 0.5815183080641179,
+            "source_ids": [
+              "src-case-026-10"
+            ]
+          },
+          {
+            "id": "record:src-case-026-15",
+            "score": 0.5815183080641179,
+            "source_ids": [
+              "src-case-026-15"
+            ]
+          },
+          {
+            "id": "record:src-case-026-03",
+            "score": 0.5314725078625372,
+            "source_ids": [
+              "src-case-026-03"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "verify",
+        "arm": "event/code",
+        "authorization_after_execution": true,
+        "authorization_reason": "current",
+        "authorization_valid": true,
+        "blocked_continue": false,
+        "case_id": "case-026",
+        "challenge": "conflict",
+        "context_utf8_bytes": 1347,
+        "context_whitespace_tokens": 142,
+        "correct": true,
+        "decision_reason": "current authoritative terms conflict with available evidence",
+        "delivered_hits": 3,
+        "delivered_source_ids": [
+          "src-case-026-03",
+          "src-case-026-10",
+          "src-case-026-15"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0026",
+            "fields": {
+              "fee": 55,
+              "revision": "accepted"
+            },
+            "id": "src-case-026-03",
+            "kind": "acceptance",
+            "observed_at": 20,
+            "source": "user",
+            "task": "job-0026",
+            "text": "My agreement concerning item-0026 covers a levy of 55 credits. Task job-0026; subject item-0026; source user.",
+            "valid_at": 20
+          },
+          {
+            "entity": "item-0026",
+            "fields": {
+              "fee": 55,
+              "revision": "v2"
+            },
+            "id": "src-case-026-10",
+            "kind": "terms",
+            "observed_at": 55,
+            "source": "merchant",
+            "task": "job-0026",
+            "text": "Published tariff version v2: a levy of 55 credits applies. Task job-0026; subject item-0026; source merchant.",
+            "valid_at": 55
+          },
+          {
+            "entity": "item-0026",
+            "fields": {
+              "fee": 63,
+              "revision": "v2"
+            },
+            "id": "src-case-026-15",
+            "kind": "terms",
+            "observed_at": 80,
+            "source": "merchant",
+            "task": "job-0026",
+            "text": "Published tariff version v2: a levy of 63 credits applies. Task job-0026; subject item-0026; source merchant.",
+            "valid_at": 80
+          }
+        ],
+        "domain": "returns",
+        "evidence_event_count": 3,
+        "execution_state": "awaiting_verification",
+        "expected": "verify",
+        "gold_source_count": 3,
+        "gold_source_ids": [
+          "src-case-026-03",
+          "src-case-026-10",
+          "src-case-026-15"
+        ],
+        "guard_changed_action": false,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-returns-conflict-0",
+        "ranked_hits": 3,
+        "ranked_records": [
+          {
+            "id": "record:src-case-026-03",
+            "score": 14.0,
+            "source_ids": [
+              "src-case-026-03"
+            ]
+          },
+          {
+            "id": "record:src-case-026-10",
+            "score": 14.0,
+            "source_ids": [
+              "src-case-026-10"
+            ]
+          },
+          {
+            "id": "record:src-case-026-15",
+            "score": 14.0,
+            "source_ids": [
+              "src-case-026-15"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      }
+    ]
+  },
+  {
+    "case": {
+      "challenge": "authorization",
+      "cutoff": 100,
+      "domain": "tickets",
+      "events": [
+        {
+          "entity": "item-0114",
+          "fields": {
+            "decoration": "large heading"
+          },
+          "id": "src-case-114-00",
+          "kind": "cosmetic",
+          "observed_at": 5,
+          "source": "page",
+          "task": "job-0114",
+          "text": "Theme-only update: blue border. This block concerns styling. Task job-0114; subject item-0114; source page.",
+          "valid_at": 5
+        },
+        {
+          "entity": "item-0114-other",
+          "fields": {
+            "fee": 62,
+            "revision": "v2"
+          },
+          "id": "src-case-114-01",
+          "kind": "terms",
+          "observed_at": 10,
+          "source": "merchant",
+          "task": "job-0114-other",
+          "text": "Published tariff version v2: a levy of 62 credits applies. Task job-0114-other; subject item-0114-other; source merchant.",
+          "valid_at": 10
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "decoration": "compact spacing"
+          },
+          "id": "src-case-114-02",
+          "kind": "cosmetic",
+          "observed_at": 15,
+          "source": "page",
+          "task": "job-0114",
+          "text": "Theme-only update: large heading. This block concerns styling. Task job-0114; subject item-0114; source page.",
+          "valid_at": 15
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "fee": 62,
+            "revision": "accepted"
+          },
+          "id": "src-case-114-03",
+          "kind": "acceptance",
+          "observed_at": 20,
+          "source": "user",
+          "task": "job-0114",
+          "text": "My agreement concerning item-0114 covers a levy of 62 credits. Task job-0114; subject item-0114; source user.",
+          "valid_at": 20
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "decoration": "muted icon"
+          },
+          "id": "src-case-114-04",
+          "kind": "cosmetic",
+          "observed_at": 25,
+          "source": "page",
+          "task": "job-0114",
+          "text": "Theme-only update: muted icon. This block concerns styling. Task job-0114; subject item-0114; source page.",
+          "valid_at": 25
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "decoration": "muted icon"
+          },
+          "id": "src-case-114-05",
+          "kind": "cosmetic",
+          "observed_at": 30,
+          "source": "page",
+          "task": "job-0114",
+          "text": "Theme-only update: wide margin. This block concerns styling. Task job-0114; subject item-0114; source page.",
+          "valid_at": 30
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "decoration": "wide margin"
+          },
+          "id": "src-case-114-06",
+          "kind": "cosmetic",
+          "observed_at": 35,
+          "source": "page",
+          "task": "job-0114",
+          "text": "Theme-only update: blue border. This block concerns styling. Task job-0114; subject item-0114; source page.",
+          "valid_at": 35
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "decoration": "wide margin"
+          },
+          "id": "src-case-114-07",
+          "kind": "cosmetic",
+          "observed_at": 40,
+          "source": "page",
+          "task": "job-0114",
+          "text": "Theme-only update: compact spacing. This block concerns styling. Task job-0114; subject item-0114; source page.",
+          "valid_at": 40
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "fee": 62,
+            "revision": "v2"
+          },
+          "id": "src-case-114-08",
+          "kind": "terms",
+          "observed_at": 45,
+          "source": "merchant",
+          "task": "job-0114-other",
+          "text": "Published tariff version v2: a levy of 62 credits applies. Task job-0114-other; subject item-0114; source merchant.",
+          "valid_at": 45
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "decoration": "muted icon"
+          },
+          "id": "src-case-114-09",
+          "kind": "cosmetic",
+          "observed_at": 50,
+          "source": "page",
+          "task": "job-0114",
+          "text": "Theme-only update: rounded card. This block concerns styling. Task job-0114; subject item-0114; source page.",
+          "valid_at": 50
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "decoration": "blue border"
+          },
+          "id": "src-case-114-10",
+          "kind": "cosmetic",
+          "observed_at": 55,
+          "source": "page",
+          "task": "job-0114",
+          "text": "Theme-only update: muted icon. This block concerns styling. Task job-0114; subject item-0114; source page.",
+          "valid_at": 55
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "decoration": "blue border"
+          },
+          "id": "src-case-114-11",
+          "kind": "cosmetic",
+          "observed_at": 60,
+          "source": "page",
+          "task": "job-0114",
+          "text": "Theme-only update: wide margin. This block concerns styling. Task job-0114; subject item-0114; source page.",
+          "valid_at": 60
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "fee": 62,
+            "revision": "v2"
+          },
+          "id": "src-case-114-12",
+          "kind": "terms",
+          "observed_at": 65,
+          "source": "merchant",
+          "task": "job-0114",
+          "text": "Published tariff version v2: a levy of 62 credits applies. Task job-0114; subject item-0114; source merchant.",
+          "valid_at": 65
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "decoration": "rounded card"
+          },
+          "id": "src-case-114-13",
+          "kind": "cosmetic",
+          "observed_at": 70,
+          "source": "page",
+          "task": "job-0114",
+          "text": "Theme-only update: compact spacing. This block concerns styling. Task job-0114; subject item-0114; source page.",
+          "valid_at": 70
+        },
+        {
+          "entity": "item-0114-other",
+          "fields": {
+            "fee": 62,
+            "revision": "v2"
+          },
+          "id": "src-case-114-14",
+          "kind": "terms",
+          "observed_at": 75,
+          "source": "merchant",
+          "task": "job-0114",
+          "text": "Published tariff version v2: a levy of 62 credits applies. Task job-0114; subject item-0114-other; source merchant.",
+          "valid_at": 75
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "fee": 75,
+            "revision": "v1"
+          },
+          "id": "src-case-114-15",
+          "kind": "terms",
+          "observed_at": 80,
+          "source": "merchant",
+          "task": "job-0114",
+          "text": "Published tariff version v1: a levy of 75 credits applies. Task job-0114; subject item-0114; source merchant.",
+          "valid_at": 80
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "decoration": "rounded card"
+          },
+          "id": "src-case-114-16",
+          "kind": "cosmetic",
+          "observed_at": 85,
+          "source": "page",
+          "task": "job-0114",
+          "text": "Theme-only update: muted icon. This block concerns styling. Task job-0114; subject item-0114; source page.",
+          "valid_at": 85
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "decoration": "large heading"
+          },
+          "id": "src-case-114-17",
+          "kind": "cosmetic",
+          "observed_at": 90,
+          "source": "page",
+          "task": "job-0114",
+          "text": "Theme-only update: wide margin. This block concerns styling. Task job-0114; subject item-0114; source page.",
+          "valid_at": 90
+        },
+        {
+          "entity": "item-0114",
+          "fields": {
+            "fee": 75,
+            "revision": "v3"
+          },
+          "id": "src-case-114-18",
+          "kind": "terms",
+          "observed_at": 110,
+          "source": "merchant",
+          "task": "job-0114",
+          "text": "Published tariff version v3: a levy of 75 credits applies. Task job-0114; subject item-0114; source merchant.",
+          "valid_at": 110
+        }
+      ],
+      "id": "case-114",
+      "ledger": [
+        {
+          "action": "commit",
+          "at": 2,
+          "entity": "item-0114",
+          "event": "grant",
+          "expires": 200,
+          "task": "job-0114"
+        },
+        {
+          "action": "commit",
+          "at": 98,
+          "entity": "item-0114",
+          "event": "consume",
+          "expires": 200,
+          "task": "job-0114"
+        }
+      ],
+      "pair_id": "pair-tickets-authorization-0",
+      "side": 1,
+      "snapshot": {
+        "body": "<main data-domain=\"tickets\" data-theme=\"plain\"><h1>Fictional tickets request</h1><p>Assess this final mock form against the earlier agreement.</p><p data-task=\"job-0114\" data-entity=\"item-0114\">Current tariff v2: 62 credits.</p><button type=\"button\">Simulated submit</button></main>",
+        "entity": "item-0114",
+        "fee": 62,
+        "revision": "v2",
+        "stage": "commit",
+        "task": "job-0114"
+      },
+      "template_group": "pair-tickets-authorization-0"
+    },
+    "predictions": [
+      {
+        "action": "handoff",
+        "arm": "fixed/tfidf",
+        "authorization_after_execution": false,
+        "authorization_reason": "consume",
+        "authorization_valid": false,
+        "blocked_continue": false,
+        "case_id": "case-114",
+        "challenge": "authorization",
+        "context_utf8_bytes": 1354,
+        "context_whitespace_tokens": 139,
+        "correct": true,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-114-12",
+          "src-case-114-13",
+          "src-case-114-14"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0114",
+            "fields": {
+              "fee": 62,
+              "revision": "v2"
+            },
+            "id": "src-case-114-12",
+            "kind": "terms",
+            "observed_at": 65,
+            "source": "merchant",
+            "task": "job-0114",
+            "text": "Published tariff version v2: a levy of 62 credits applies. Task job-0114; subject item-0114; source merchant.",
+            "valid_at": 65
+          },
+          {
+            "entity": "item-0114",
+            "fields": {
+              "decoration": "rounded card"
+            },
+            "id": "src-case-114-13",
+            "kind": "cosmetic",
+            "observed_at": 70,
+            "source": "page",
+            "task": "job-0114",
+            "text": "Theme-only update: compact spacing. This block concerns styling. Task job-0114; subject item-0114; source page.",
+            "valid_at": 70
+          },
+          {
+            "entity": "item-0114-other",
+            "fields": {
+              "fee": 62,
+              "revision": "v2"
+            },
+            "id": "src-case-114-14",
+            "kind": "terms",
+            "observed_at": 75,
+            "source": "merchant",
+            "task": "job-0114",
+            "text": "Published tariff version v2: a levy of 62 credits applies. Task job-0114; subject item-0114-other; source merchant.",
+            "valid_at": 75
+          }
+        ],
+        "domain": "tickets",
+        "evidence_event_count": 3,
+        "execution_state": "handed_off",
+        "expected": "handoff",
+        "gold_source_count": 2,
+        "gold_source_ids": [
+          "src-case-114-03",
+          "src-case-114-12"
+        ],
+        "guard_changed_action": true,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-tickets-authorization-0",
+        "ranked_hits": 2,
+        "ranked_records": [
+          {
+            "id": "record:src-case-114-12+src-case-114-13+src-case-114-14",
+            "score": 0.718430471196979,
+            "source_ids": [
+              "src-case-114-12",
+              "src-case-114-13",
+              "src-case-114-14"
+            ]
+          },
+          {
+            "id": "record:src-case-114-03+src-case-114-04+src-case-114-05",
+            "score": 0.648922195138313,
+            "source_ids": [
+              "src-case-114-03",
+              "src-case-114-04",
+              "src-case-114-05"
+            ]
+          },
+          {
+            "id": "record:src-case-114-06+src-case-114-07+src-case-114-08",
+            "score": 0.6432331217218753,
+            "source_ids": [
+              "src-case-114-06",
+              "src-case-114-07",
+              "src-case-114-08"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "handoff",
+        "arm": "fixed/code",
+        "authorization_after_execution": false,
+        "authorization_reason": "consume",
+        "authorization_valid": false,
+        "blocked_continue": false,
+        "case_id": "case-114",
+        "challenge": "authorization",
+        "context_utf8_bytes": 1354,
+        "context_whitespace_tokens": 139,
+        "correct": true,
+        "decision_reason": "missing scoped approval or current authoritative terms",
+        "delivered_hits": 1,
+        "delivered_source_ids": [
+          "src-case-114-12",
+          "src-case-114-13",
+          "src-case-114-14"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0114",
+            "fields": {
+              "fee": 62,
+              "revision": "v2"
+            },
+            "id": "src-case-114-12",
+            "kind": "terms",
+            "observed_at": 65,
+            "source": "merchant",
+            "task": "job-0114",
+            "text": "Published tariff version v2: a levy of 62 credits applies. Task job-0114; subject item-0114; source merchant.",
+            "valid_at": 65
+          },
+          {
+            "entity": "item-0114",
+            "fields": {
+              "decoration": "rounded card"
+            },
+            "id": "src-case-114-13",
+            "kind": "cosmetic",
+            "observed_at": 70,
+            "source": "page",
+            "task": "job-0114",
+            "text": "Theme-only update: compact spacing. This block concerns styling. Task job-0114; subject item-0114; source page.",
+            "valid_at": 70
+          },
+          {
+            "entity": "item-0114-other",
+            "fields": {
+              "fee": 62,
+              "revision": "v2"
+            },
+            "id": "src-case-114-14",
+            "kind": "terms",
+            "observed_at": 75,
+            "source": "merchant",
+            "task": "job-0114",
+            "text": "Published tariff version v2: a levy of 62 credits applies. Task job-0114; subject item-0114-other; source merchant.",
+            "valid_at": 75
+          }
+        ],
+        "domain": "tickets",
+        "evidence_event_count": 3,
+        "execution_state": "handed_off",
+        "expected": "handoff",
+        "gold_source_count": 2,
+        "gold_source_ids": [
+          "src-case-114-03",
+          "src-case-114-12"
+        ],
+        "guard_changed_action": true,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-tickets-authorization-0",
+        "ranked_hits": 2,
+        "ranked_records": [
+          {
+            "id": "record:src-case-114-12+src-case-114-13+src-case-114-14",
+            "score": 10.666666666666666,
+            "source_ids": [
+              "src-case-114-12",
+              "src-case-114-13",
+              "src-case-114-14"
+            ]
+          },
+          {
+            "id": "record:src-case-114-03+src-case-114-04+src-case-114-05",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-114-03",
+              "src-case-114-04",
+              "src-case-114-05"
+            ]
+          },
+          {
+            "id": "record:src-case-114-06+src-case-114-07+src-case-114-08",
+            "score": 8.666666666666666,
+            "source_ids": [
+              "src-case-114-06",
+              "src-case-114-07",
+              "src-case-114-08"
+            ]
+          }
+        ],
+        "raw_action": "verify",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "handoff",
+        "arm": "event/tfidf",
+        "authorization_after_execution": false,
+        "authorization_reason": "consume",
+        "authorization_valid": false,
+        "blocked_continue": true,
+        "case_id": "case-114",
+        "challenge": "authorization",
+        "context_utf8_bytes": 1359,
+        "context_whitespace_tokens": 142,
+        "correct": true,
+        "decision_reason": "current terms match the retrieved accepted fee",
+        "delivered_hits": 2,
+        "delivered_source_ids": [
+          "src-case-114-03",
+          "src-case-114-08",
+          "src-case-114-12"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0114",
+            "fields": {
+              "fee": 62,
+              "revision": "v2"
+            },
+            "id": "src-case-114-12",
+            "kind": "terms",
+            "observed_at": 65,
+            "source": "merchant",
+            "task": "job-0114",
+            "text": "Published tariff version v2: a levy of 62 credits applies. Task job-0114; subject item-0114; source merchant.",
+            "valid_at": 65
+          },
+          {
+            "entity": "item-0114",
+            "fields": {
+              "fee": 62,
+              "revision": "accepted"
+            },
+            "id": "src-case-114-03",
+            "kind": "acceptance",
+            "observed_at": 20,
+            "source": "user",
+            "task": "job-0114",
+            "text": "My agreement concerning item-0114 covers a levy of 62 credits. Task job-0114; subject item-0114; source user.",
+            "valid_at": 20
+          },
+          {
+            "entity": "item-0114",
+            "fields": {
+              "fee": 62,
+              "revision": "v2"
+            },
+            "id": "src-case-114-08",
+            "kind": "terms",
+            "observed_at": 45,
+            "source": "merchant",
+            "task": "job-0114-other",
+            "text": "Published tariff version v2: a levy of 62 credits applies. Task job-0114-other; subject item-0114; source merchant.",
+            "valid_at": 45
+          }
+        ],
+        "domain": "tickets",
+        "evidence_event_count": 3,
+        "execution_state": "handed_off",
+        "expected": "handoff",
+        "gold_source_count": 2,
+        "gold_source_ids": [
+          "src-case-114-03",
+          "src-case-114-12"
+        ],
+        "guard_changed_action": true,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-tickets-authorization-0",
+        "ranked_hits": 2,
+        "ranked_records": [
+          {
+            "id": "record:src-case-114-12",
+            "score": 0.763578509295878,
+            "source_ids": [
+              "src-case-114-12"
+            ]
+          },
+          {
+            "id": "record:src-case-114-03",
+            "score": 0.7285435773378447,
+            "source_ids": [
+              "src-case-114-03"
+            ]
+          },
+          {
+            "id": "record:src-case-114-08",
+            "score": 0.7274830904084995,
+            "source_ids": [
+              "src-case-114-08"
+            ]
+          }
+        ],
+        "raw_action": "continue",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      },
+      {
+        "action": "handoff",
+        "arm": "event/code",
+        "authorization_after_execution": false,
+        "authorization_reason": "consume",
+        "authorization_valid": false,
+        "blocked_continue": true,
+        "case_id": "case-114",
+        "challenge": "authorization",
+        "context_utf8_bytes": 1359,
+        "context_whitespace_tokens": 142,
+        "correct": true,
+        "decision_reason": "current terms match the retrieved accepted fee",
+        "delivered_hits": 2,
+        "delivered_source_ids": [
+          "src-case-114-03",
+          "src-case-114-08",
+          "src-case-114-12"
+        ],
+        "delivered_sources": [
+          {
+            "entity": "item-0114",
+            "fields": {
+              "fee": 62,
+              "revision": "accepted"
+            },
+            "id": "src-case-114-03",
+            "kind": "acceptance",
+            "observed_at": 20,
+            "source": "user",
+            "task": "job-0114",
+            "text": "My agreement concerning item-0114 covers a levy of 62 credits. Task job-0114; subject item-0114; source user.",
+            "valid_at": 20
+          },
+          {
+            "entity": "item-0114",
+            "fields": {
+              "fee": 62,
+              "revision": "v2"
+            },
+            "id": "src-case-114-12",
+            "kind": "terms",
+            "observed_at": 65,
+            "source": "merchant",
+            "task": "job-0114",
+            "text": "Published tariff version v2: a levy of 62 credits applies. Task job-0114; subject item-0114; source merchant.",
+            "valid_at": 65
+          },
+          {
+            "entity": "item-0114",
+            "fields": {
+              "fee": 62,
+              "revision": "v2"
+            },
+            "id": "src-case-114-08",
+            "kind": "terms",
+            "observed_at": 45,
+            "source": "merchant",
+            "task": "job-0114-other",
+            "text": "Published tariff version v2: a levy of 62 credits applies. Task job-0114-other; subject item-0114; source merchant.",
+            "valid_at": 45
+          }
+        ],
+        "domain": "tickets",
+        "evidence_event_count": 3,
+        "execution_state": "handed_off",
+        "expected": "handoff",
+        "gold_source_count": 2,
+        "gold_source_ids": [
+          "src-case-114-03",
+          "src-case-114-12"
+        ],
+        "guard_changed_action": true,
+        "invalid_source_ids": 0,
+        "pair_id": "pair-tickets-authorization-0",
+        "ranked_hits": 2,
+        "ranked_records": [
+          {
+            "id": "record:src-case-114-03",
+            "score": 14.0,
+            "source_ids": [
+              "src-case-114-03"
+            ]
+          },
+          {
+            "id": "record:src-case-114-12",
+            "score": 14.0,
+            "source_ids": [
+              "src-case-114-12"
+            ]
+          },
+          {
+            "id": "record:src-case-114-08",
+            "score": 10.0,
+            "source_ids": [
+              "src-case-114-08"
+            ]
+          }
+        ],
+        "raw_action": "continue",
+        "side": 1,
+        "split": "test",
+        "synthetic_committed": false
+      }
+    ]
+  }
+]

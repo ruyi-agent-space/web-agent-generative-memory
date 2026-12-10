@@ -1,0 +1,14 @@
+{
+  "protocol": "Pilot 0 v0.1 / 313104fdfcb2d7daad17c1afea49a32e867b1d79",
+  "seed": 20261210,
+  "fixed_width": 3,
+  "top_k": 3,
+  "evidence_event_budget": 3,
+  "source_text_token_cap": 96,
+  "code_weights": {"scope": 8, "role": 4, "source": 1, "field": 1},
+  "near_duplicate_jaccard_threshold": 0.8,
+  "bootstrap_pair_replicates": 2000,
+  "selection": "Frozen design constants before inspecting held-out output; no tuning on validation or test.",
+  "candidate_memory": "Each resettable task's own observed prefix, including cross-scope distractors; no cross-case facts or permissions transferred.",
+  "arms": ["fixed/tfidf", "fixed/code", "event/tfidf", "event/code"]
+}
