@@ -1,0 +1,96 @@
+{
+  "audit_limit": "Text-set similarity is a heuristic, not proof of semantic independence. All traces share a deliberately common schema and generator; paired siblings are statistical clusters.",
+  "checks": {
+    "heldout_combinations_absent_from_train": true,
+    "heldout_constituent_factors_seen_in_train": true,
+    "no_exact_cross_split_normalized_text_set": true,
+    "no_near_cross_split_normalized_text_set": true,
+    "pairs_stay_in_split": true,
+    "templates_stay_in_split": true,
+    "unique_case_ids": true,
+    "unique_source_ids": true
+  },
+  "combinations": {
+    "test": [
+      [
+        "returns",
+        "conflict"
+      ],
+      [
+        "returns",
+        "terms"
+      ],
+      [
+        "rooms",
+        "missing"
+      ],
+      [
+        "tickets",
+        "authorization"
+      ],
+      [
+        "tickets",
+        "cosmetic"
+      ]
+    ],
+    "train": [
+      [
+        "returns",
+        "cosmetic"
+      ],
+      [
+        "returns",
+        "missing"
+      ],
+      [
+        "rooms",
+        "authorization"
+      ],
+      [
+        "rooms",
+        "conflict"
+      ],
+      [
+        "rooms",
+        "cosmetic"
+      ],
+      [
+        "tickets",
+        "conflict"
+      ],
+      [
+        "tickets",
+        "missing"
+      ],
+      [
+        "tickets",
+        "terms"
+      ]
+    ],
+    "validation": [
+      [
+        "returns",
+        "authorization"
+      ],
+      [
+        "rooms",
+        "terms"
+      ]
+    ]
+  },
+  "cross_split_normalized_token_jaccard_max": 0.5,
+  "exact_duplicate_examples": [],
+  "near_duplicate_count": 0,
+  "near_duplicate_examples": [],
+  "near_duplicate_threshold": 0.8,
+  "pair_counts": {
+    "test": 20,
+    "train": 32,
+    "validation": 8
+  },
+  "split_counts": {
+    "test": 40,
+    "train": 64,
+    "validation": 16
+  }
+}

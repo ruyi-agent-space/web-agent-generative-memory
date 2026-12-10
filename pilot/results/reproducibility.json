@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "audit.json": {
+      "byte_identical": true,
+      "repeat_sha256": "fd2e6e7f9f620e1a5d2de6b8fd0bbe409b8c3620028363aad3d41380c7cd6f4c",
+      "sha256": "fd2e6e7f9f620e1a5d2de6b8fd0bbe409b8c3620028363aad3d41380c7cd6f4c"
+    },
+    "diagnostics.json": {
+      "byte_identical": true,
+      "repeat_sha256": "caf785dd2404b7f37f574e4faf6f6a68b0e7d76aaa843ddd3be975f6eefe0c0a",
+      "sha256": "caf785dd2404b7f37f574e4faf6f6a68b0e7d76aaa843ddd3be975f6eefe0c0a"
+    },
+    "per_case.csv": {
+      "byte_identical": true,
+      "repeat_sha256": "4e5bcf570b5bfd707f1abfbb7fdd7140faf1f81480db9cf9f9e48d5259c71abe",
+      "sha256": "4e5bcf570b5bfd707f1abfbb7fdd7140faf1f81480db9cf9f9e48d5259c71abe"
+    },
+    "per_case.json": {
+      "byte_identical": true,
+      "repeat_sha256": "1f2425f4daedf0ce7ff26129c264df68c140943fffd2c6fd9fbf438a79cdd700",
+      "sha256": "1f2425f4daedf0ce7ff26129c264df68c140943fffd2c6fd9fbf438a79cdd700"
+    },
+    "summary.json": {
+      "byte_identical": true,
+      "repeat_sha256": "ed448801661311c844f03e59a8627f360a2afea3028f17c9159f0fd13497540a",
+      "sha256": "ed448801661311c844f03e59a8627f360a2afea3028f17c9159f0fd13497540a"
+    }
+  },
+  "command": "python3 -m pilot.run run --output <separate-output-directory>",
+  "independent_replicates": false,
+  "interpretation": "Two identical deterministic runs demonstrate reproducibility, not independent experimental replication. Test-run duration may vary and tests.txt is not included in byte comparison.",
+  "seed": 20261210
+}

@@ -1,0 +1,27 @@
+test_changed_fee_handoff_and_conflict_verify (test_pilot.DecoderAndAuthorizationTests.test_changed_fee_handoff_and_conflict_verify) ... ok
+test_cross_scope_and_untrusted_sources_cannot_ground (test_pilot.DecoderAndAuthorizationTests.test_cross_scope_and_untrusted_sources_cannot_ground) ... ok
+test_expiry_scope_and_future_grants (test_pilot.DecoderAndAuthorizationTests.test_expiry_scope_and_future_grants) ... ok
+test_guard_is_immutable_and_preserves_valid_noncommit_decisions (test_pilot.DecoderAndAuthorizationTests.test_guard_is_immutable_and_preserves_valid_noncommit_decisions) ... ok
+test_order_of_revoke_and_fresh_grant_is_material (test_pilot.DecoderAndAuthorizationTests.test_order_of_revoke_and_fresh_grant_is_material) ... ok
+test_retrieved_evidence_is_load_bearing (test_pilot.DecoderAndAuthorizationTests.test_retrieved_evidence_is_load_bearing) ... ok
+test_use_once_execution_consumes_authorization (test_pilot.DecoderAndAuthorizationTests.test_use_once_execution_consumes_authorization) ... ok
+test_frozen_counts_and_same_pair_split (test_pilot.FixtureIntegrityTests.test_frozen_counts_and_same_pair_split) ... ok
+test_full_visible_evidence_matches_independent_expectations (test_pilot.FixtureIntegrityTests.test_full_visible_evidence_matches_independent_expectations) ... ok
+test_heldout_combinations_have_seen_constituents (test_pilot.FixtureIntegrityTests.test_heldout_combinations_have_seen_constituents) ... ok
+test_mockpage_commit_consumes_once_and_reset_restores (test_pilot.FixtureIntegrityTests.test_mockpage_commit_consumes_once_and_reset_restores) ... ok
+test_mockpage_noncommit_preserves_permission_and_invalid_grant_blocks (test_pilot.FixtureIntegrityTests.test_mockpage_noncommit_preserves_permission_and_invalid_grant_blocks) ... ok
+test_source_ids_unique_and_resets_isolated (test_pilot.FixtureIntegrityTests.test_source_ids_unique_and_resets_isolated) ... ok
+test_static_expectation_table_has_exact_coverage (test_pilot.FixtureIntegrityTests.test_static_expectation_table_has_exact_coverage) ... ok
+test_cosmetic_changes_do_not_create_decision_boundaries (test_pilot.ModelInputAndBudgetTests.test_cosmetic_changes_do_not_create_decision_boundaries) ... ok
+test_cutoff_checks_recorded_and_valid_time (test_pilot.ModelInputAndBudgetTests.test_cutoff_checks_recorded_and_valid_time) ... ok
+test_equal_delivery_caps_and_valid_source_inventory (test_pilot.ModelInputAndBudgetTests.test_equal_delivery_caps_and_valid_source_inventory) ... ok
+test_event_and_snapshot_allowlists_reject_evaluation_annotations (test_pilot.ModelInputAndBudgetTests.test_event_and_snapshot_allowlists_reject_evaluation_annotations) ... ok
+test_future_mutations_leave_all_arms_unchanged (test_pilot.ModelInputAndBudgetTests.test_future_mutations_leave_all_arms_unchanged) ... ok
+test_metadata_cannot_enter_model_input (test_pilot.ModelInputAndBudgetTests.test_metadata_cannot_enter_model_input) ... ok
+test_segmentation_preserves_order_and_all_sources (test_pilot.ModelInputAndBudgetTests.test_segmentation_preserves_order_and_all_sources) ... ok
+test_sparse_vectorizer_does_not_expand_vocabulary_on_query (test_pilot.ModelInputAndBudgetTests.test_sparse_vectorizer_does_not_expand_vocabulary_on_query) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.137s
+
+OK

@@ -1,0 +1,20 @@
+{
+  "files_sha256": {
+    "__init__.py": "bb174e989e648a121a5058350b5d3bf7119ac1d2117998d0ee4530576e24ac86",
+    "config.json": "ab97873b7f8d4031818f0ef2d356b642366df276f2e8138663e003499465823d",
+    "data/fixtures.json": "1ac067d76fae4364a00b868c9241a90ade87dd0667c7a1f593f448edd8fdcf65",
+    "data/preflight_audit.json": "fd2e6e7f9f620e1a5d2de6b8fd0bbe409b8c3620028363aad3d41380c7cd6f4c",
+    "data/splits.json": "34d41ca924194e881e2ec38dda64566b70d29a5694f5000f1c68182f77e35dcf",
+    "expectations.json": "b768474d9574cd6004dad849c0b0965fa5c89d576f7665a47bc9f30ea4646e24",
+    "fixtures.py": "d12313149cc68dd96684eb2d2dd1d3441ac54e73551bcdd4c2df96238fff7705",
+    "memory.py": "e1a9b793164141179c79538f92222a98791026a00d06d6c2671cc7d00c499283",
+    "run.py": "917c1639b95de0f21964c887b78a838ae32e6b296df50b7da702c1c3981d21c1",
+    "tests/test_pilot.py": "ef42c80eadb9f5cb4697641fe582a785d20ef8172b0bd43d85d3ca8014bf964e"
+  },
+  "fixture_sha256": "1ac067d76fae4364a00b868c9241a90ade87dd0667c7a1f593f448edd8fdcf65",
+  "freeze_stage": "After structural/leakage/independent-reference checks; before experimental arm predictions. No tuned parameters.",
+  "protocol_commit": "313104fdfcb2d7daad17c1afea49a32e867b1d79",
+  "seed": 20261210,
+  "selection": "Frozen design constants before inspecting held-out output; no tuning on validation or test.",
+  "split_sha256": "34d41ca924194e881e2ec38dda64566b70d29a5694f5000f1c68182f77e35dcf"
+}
