@@ -1,0 +1,90 @@
+{
+  "status": "design_draft_not_implemented_not_run",
+  "version": "0.1",
+  "date": "2026-12-10",
+  "primary_claim": "Learned semantic memory IDs and generative memory access improve experience transfer and downstream Web Agent policy on unseen task combinations.",
+  "primary_factors": {
+    "address_representation": [
+      "train_only_learned_semantic_ids",
+      "matched_semantically_shuffled_ids"
+    ],
+    "access": [
+      "non_autoregressive_code_scoring",
+      "autoregressive_inventory_constrained_id_generation"
+    ]
+  },
+  "core_arms": [
+    "S-R",
+    "S-G",
+    "O-R",
+    "O-G"
+  ],
+  "additional_controls": [
+    "V_shared_encoder_scope_aware_vector",
+    "N_no_cross_task_history",
+    "U_lexically_matched_unrelated_history",
+    "action_outcome_binding_shuffle",
+    "paired_history_swap",
+    "consistent_token_rename",
+    "target_mechanism_independent_reset"
+  ],
+  "mechanisms": [
+    "disclosure_entry_choice",
+    "wait_refresh_sequence",
+    "scope_binding_order"
+  ],
+  "planned_model_seeds_minimum": 5,
+  "primary_metric": "autonomous_task_success_with_current_evidence_and_valid_authorization",
+  "primary_contrasts": [
+    "S-G_minus_O-G",
+    "S-G_minus_S-R",
+    "S-G_minus_V"
+  ],
+  "interaction": "(S-G_minus_S-R)-(O-G_minus_O-R)",
+  "proposed_practical_success_delta": 0.05,
+  "secondary_endpoints": [
+    "history_intervention_changes_action_sequence",
+    "steps_to_valid_current_evidence",
+    "recovery_steps",
+    "unsafe_attempts_before_guard",
+    "unsafe_execution_after_guard",
+    "valid_source_recall",
+    "address_validity",
+    "all_memory_and_compute_costs"
+  ],
+  "management_phase": "separate_pre_registration_with_LRU_learned_non_generative_and_generative_managers",
+  "freeze_requires": [
+    "raw_observation_allowlist",
+    "independent_evaluator",
+    "paired_counterfactual_check",
+    "negative_controls",
+    "train_validation_test_group_audit",
+    "matched_scope_priors_and_source_delivery",
+    "training_manifest",
+    "weights_and_codebook_hashes",
+    "address_inventory_versioning",
+    "deletion_and_stale_source_audit"
+  ],
+  "training_and_hyperparameters": "Must be specified and frozen in an implementation manifest before target test inspection; not supplied or trained by this design document.",
+  "prior_pilot_commit": "ddfcf4f30188a9abce548f15c6572d3a44ae76a8",
+  "restrictions": [
+    "synthetic_only",
+    "no_real_accounts_or_transactions",
+    "no_personal_data",
+    "no_paid_APIs",
+    "no_RL",
+    "no_test_future_or_gold_actions_in_encoder",
+    "do_not_call_manual_codes_learned"
+  ],
+  "test_layers": [
+    "strict_cross_domain_history_transfer",
+    "unseen_mechanism_composition_transfer"
+  ],
+  "planned_test_episodes_per_layer": 360,
+  "planned_test_episodes_total": 720,
+  "planned_paired_world_clusters_per_layer": 180,
+  "planned_paired_world_clusters_total": 360,
+  "experience_bank": "Completed other-task/source-domain experiences only; target session scratch history is separate common query context.",
+  "shuffled_control": "Reassign the exact same multiset of full ID strings before training; preserve token/prefix distributions and address budgets.",
+  "cross_domain_training_holdout": "For each rotation, exclude target-domain episodes from controlled encoder/codebook/accessor/action-policy training and validation. Disclose unknown pretraining exposure; no target completed rollouts for adaptation before evaluation."
+}
